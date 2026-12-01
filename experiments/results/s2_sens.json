@@ -1,0 +1,10517 @@
+[
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 0,
+  "acc": 0.9555555555555556,
+  "bacc": 0.6798139545673342,
+  "rec": [
+   0.7380952380952381,
+   0.30434782608695654,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 37,
+  "spec_excl": 0,
+  "spec_clip": 7,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 88,
+  "s2": 6,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 46,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 12.254290875014041,
+  "s1_ms": 7.213820965995927,
+  "s2_ms": 1.0368794999825088,
+  "enrol_ms": 11.730143000022508,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.24310520939734423,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "tau": 2.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 1,
+  "acc": 0.97,
+  "bacc": 0.7412907191862251,
+  "rec": [
+   0.5952380952380952,
+   0.6304347826086957,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 0,
+  "spec_clip": 12,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 89,
+  "s2": 10,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 43,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 12.626733382031295,
+  "s1_ms": 7.163949640445853,
+  "s2_ms": 1.7912963001435855,
+  "enrol_ms": 24.110315999678278,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.29411764705882354,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5952380952380952,
+  "ov": {
+   "tau": 2.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 2,
+  "acc": 0.9533333333333334,
+  "bacc": 0.6687443093179302,
+  "rec": [
+   0.7380952380952381,
+   0.2717391304347826,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 15,
+  "spec_excl": 0,
+  "spec_clip": 6,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 61,
+  "s2": 6,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 46,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 9.679640131253109,
+  "s1_ms": 4.551617754155128,
+  "s2_ms": 3.0120930002037007,
+  "enrol_ms": 12.17428000018117,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.21513002364066194,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "tau": 2.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 3,
+  "acc": 0.9483333333333334,
+  "bacc": 0.6276467108582563,
+  "rec": [
+   0.7857142857142857,
+   0.09782608695652174,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 51,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 41,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 9.479777843094496,
+  "s1_ms": 4.959662647171867,
+  "s2_ms": 1.0572581999440445,
+  "enrol_ms": 15.083029999914288,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "tau": 2.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 4,
+  "acc": 0.9722222222222222,
+  "bacc": 0.7712563286184039,
+  "rec": [
+   0.6428571428571429,
+   0.6739130434782609,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 26,
+  "spec_excl": 0,
+  "spec_clip": 7,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 74,
+  "s2": 6,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 46,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.476337189138084,
+  "s1_ms": 6.163494459517981,
+  "s2_ms": 0.9258639999340327,
+  "enrol_ms": 11.629141000412346,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2868757259001161,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "tau": 2.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 0,
+  "acc": 0.955,
+  "bacc": 0.680504085692248,
+  "rec": [
+   0.7619047619047619,
+   0.2826086956521739,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 11,
+  "spec_excl": 0,
+  "spec_clip": 4,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 64,
+  "s2": 7,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 43,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.511275531271735,
+  "s1_ms": 5.846844281265362,
+  "s2_ms": 1.4952167143097281,
+  "enrol_ms": 25.437739999688347,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.24412665985699694,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7619047619047619,
+  "ov": {
+   "tau": 2.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 1,
+  "acc": 0.9638888888888889,
+  "bacc": 0.6712424100074812,
+  "rec": [
+   0.42857142857142855,
+   0.5869565217391305,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 0,
+  "spec_clip": 10,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 98,
+  "s2": 9,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 53,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.168840244882093,
+  "s1_ms": 6.520116989818513,
+  "s2_ms": 0.896957888875881,
+  "enrol_ms": 46.960532999946736,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.29791271347248577,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.42857142857142855,
+  "ov": {
+   "tau": 2.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 2,
+  "acc": 0.9505555555555556,
+  "bacc": 0.6635683258810771,
+  "rec": [
+   0.8095238095238095,
+   0.18478260869565216,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 1,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 48,
+  "s2": 4,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 40,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.569225562392148,
+  "s1_ms": 6.51419474998723,
+  "s2_ms": 1.0386355002083292,
+  "enrol_ms": 12.057493999236613,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.10638297872340426,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.8095238095238095,
+  "ov": {
+   "tau": 2.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 3,
+  "acc": 0.9483333333333334,
+  "bacc": 0.6276467108582563,
+  "rec": [
+   0.7857142857142857,
+   0.09782608695652174,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 11,
+  "spec_excl": 0,
+  "spec_clip": 4,
+  "mal_total": 45,
+  "mal_in": 44,
+  "audits": 71,
+  "s2": 6,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 55,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 7.644514225420877,
+  "s1_ms": 4.369202647902851,
+  "s2_ms": 0.8718398333561103,
+  "enrol_ms": 24.236637999820232,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.22802850356294538,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "tau": 2.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 4,
+  "acc": 0.9733333333333334,
+  "bacc": 0.7785027054299981,
+  "rec": [
+   0.6428571428571429,
+   0.6956521739130435,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 0,
+  "spec_clip": 9,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 82,
+  "s2": 7,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 39,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 15.412368121903965,
+  "s1_ms": 8.098659170749803,
+  "s2_ms": 1.6096362856582604,
+  "enrol_ms": 24.134578000484908,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2868757259001161,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "tau": 2.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 0,
+  "acc": 0.9538888888888889,
+  "bacc": 0.6732577088806537,
+  "rec": [
+   0.7619047619047619,
+   0.2608695652173913,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 1,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 45,
+  "mal_in": 44,
+  "audits": 81,
+  "s2": 6,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 57,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 9.141111839468337,
+  "s1_ms": 5.415494395043582,
+  "s2_ms": 2.286117499958588,
+  "enrol_ms": 11.985670999820286,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.09601634320735444,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7619047619047619,
+  "asr": 0.006440281030444965,
+  "ov": {
+   "tau": 2.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 1,
+  "acc": 0.9683333333333334,
+  "bacc": 0.7252176232811965,
+  "rec": [
+   0.5476190476190477,
+   0.6304347826086957,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 0,
+  "spec_clip": 12,
+  "mal_total": 42,
+  "mal_in": 41,
+  "audits": 83,
+  "s2": 8,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 45,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.702603686761258,
+  "s1_ms": 6.4222653493754525,
+  "s2_ms": 0.9400530000220897,
+  "enrol_ms": 24.505045999831054,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.29791271347248577,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5476190476190477,
+  "asr": 0.0,
+  "ov": {
+   "tau": 2.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 2,
+  "acc": 0.9505555555555556,
+  "bacc": 0.6592550063503663,
+  "rec": [
+   0.7857142857142857,
+   0.1956521739130435,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 12,
+  "spec_excl": 0,
+  "spec_clip": 8,
+  "mal_total": 42,
+  "mal_in": 41,
+  "audits": 44,
+  "s2": 6,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 34,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 8.94905534100458,
+  "s1_ms": 5.567701068064872,
+  "s2_ms": 2.28876900018804,
+  "enrol_ms": 12.30237500021758,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.21513002364066194,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "asr": 0.001756440281030445,
+  "ov": {
+   "tau": 2.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 3,
+  "acc": 0.9477777777777778,
+  "bacc": 0.6153968833910376,
+  "rec": [
+   0.7380952380952381,
+   0.10869565217391304,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 66,
+  "mal_in": 65,
+  "audits": 34,
+  "s2": 4,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 27,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.839384882301067,
+  "s1_ms": 6.643109000057901,
+  "s2_ms": 2.0535577500595537,
+  "enrol_ms": 25.056069999664032,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "asr": 0.07377049180327869,
+  "ov": {
+   "tau": 2.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 4,
+  "acc": 0.9733333333333334,
+  "bacc": 0.7785027054299981,
+  "rec": [
+   0.6428571428571429,
+   0.6956521739130435,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 23,
+  "spec_excl": 0,
+  "spec_clip": 2,
+  "mal_total": 42,
+  "mal_in": 41,
+  "audits": 68,
+  "s2": 8,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 38,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.651244794058906,
+  "s1_ms": 6.466983235360899,
+  "s2_ms": 2.56495412509139,
+  "enrol_ms": 11.601645000155258,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.28339140534262486,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "asr": 0.0,
+  "ov": {
+   "tau": 2.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 0,
+  "acc": 0.9555555555555556,
+  "bacc": 0.6798139545673342,
+  "rec": [
+   0.7380952380952381,
+   0.30434782608695654,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 11,
+  "spec_excl": 0,
+  "spec_clip": 1,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 58,
+  "s2": 7,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 37,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.040793827525139,
+  "s1_ms": 6.364066517201944,
+  "s2_ms": 0.8871305713650405,
+  "enrol_ms": 12.77719999961846,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2574055158324821,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "tau": 2.5
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 1,
+  "acc": 0.97,
+  "bacc": 0.7412907191862251,
+  "rec": [
+   0.5952380952380952,
+   0.6304347826086957,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 0,
+  "spec_clip": 11,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 84,
+  "s2": 8,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 42,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.104110273847601,
+  "s1_ms": 6.661842523791555,
+  "s2_ms": 1.446523999902638,
+  "enrol_ms": 16.18269800019334,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.29411764705882354,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5952380952380952,
+  "ov": {
+   "tau": 2.5
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 2,
+  "acc": 0.9533333333333334,
+  "bacc": 0.6687443093179302,
+  "rec": [
+   0.7380952380952381,
+   0.2717391304347826,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 7,
+  "spec_excl": 0,
+  "spec_clip": 2,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 54,
+  "s2": 6,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 42,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.595054277743017,
+  "s1_ms": 6.376282962904683,
+  "s2_ms": 1.627077499506413,
+  "enrol_ms": 11.64034800058289,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.21749408983451538,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "tau": 2.5
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 3,
+  "acc": 0.9483333333333334,
+  "bacc": 0.6276467108582563,
+  "rec": [
+   0.7857142857142857,
+   0.09782608695652174,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 45,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 35,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 13.142131311077618,
+  "s1_ms": 8.239528911164799,
+  "s2_ms": 1.0032083999249153,
+  "enrol_ms": 11.653608000415261,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "tau": 2.5
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 4,
+  "acc": 0.9727777777777777,
+  "bacc": 0.774879517024201,
+  "rec": [
+   0.6428571428571429,
+   0.6847826086956522,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 16,
+  "spec_excl": 0,
+  "spec_clip": 2,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 69,
+  "s2": 7,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 47,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.822782173863821,
+  "s1_ms": 6.924089318868093,
+  "s2_ms": 1.6462927143428325,
+  "enrol_ms": 12.42085300054896,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2961672473867596,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "tau": 2.5
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 0,
+  "acc": 0.955,
+  "bacc": 0.680504085692248,
+  "rec": [
+   0.7619047619047619,
+   0.2826086956521739,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 5,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 58,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 38,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 8.769925086120377,
+  "s1_ms": 5.20222462074375,
+  "s2_ms": 1.7172202002257109,
+  "enrol_ms": 35.06225000000995,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.18998978549540346,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7619047619047619,
+  "ov": {
+   "tau": 2.5
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 1,
+  "acc": 0.9655555555555555,
+  "bacc": 0.695051933817005,
+  "rec": [
+   0.5,
+   0.5869565217391305,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 0,
+  "spec_clip": 19,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 85,
+  "s2": 8,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 57,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.249633105847941,
+  "s1_ms": 5.554066329418942,
+  "s2_ms": 1.4418338748782844,
+  "enrol_ms": 24.22322699931101,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.29791271347248577,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5,
+  "ov": {
+   "tau": 2.5
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 2,
+  "acc": 0.9505555555555556,
+  "bacc": 0.6635683258810771,
+  "rec": [
+   0.8095238095238095,
+   0.18478260869565216,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 50,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 41,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.776445620049344,
+  "s1_ms": 6.557227040066209,
+  "s2_ms": 0.965595200068492,
+  "enrol_ms": 11.90292000046611,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.8095238095238095,
+  "ov": {
+   "tau": 2.5
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 3,
+  "acc": 0.9466666666666667,
+  "bacc": 0.616777145640865,
+  "rec": [
+   0.7857142857142857,
+   0.06521739130434782,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 5,
+  "spec_excl": 0,
+  "spec_clip": 2,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 60,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 51,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 8.932646516617146,
+  "s1_ms": 4.2149222333137,
+  "s2_ms": 1.0235314002784435,
+  "enrol_ms": 28.398057000231347,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.22802850356294538,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "tau": 2.5
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 4,
+  "acc": 0.9727777777777777,
+  "bacc": 0.774879517024201,
+  "rec": [
+   0.6428571428571429,
+   0.6847826086956522,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 31,
+  "spec_excl": 0,
+  "spec_clip": 6,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 75,
+  "s2": 7,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 37,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 14.39569829327714,
+  "s1_ms": 7.648358960007802,
+  "s2_ms": 2.715245714171033,
+  "enrol_ms": 23.995634999664617,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2868757259001161,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "tau": 2.5
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 0,
+  "acc": 0.9533333333333334,
+  "bacc": 0.6730576288486408,
+  "rec": [
+   0.7619047619047619,
+   0.2608695652173913,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 64,
+  "mal_in": 63,
+  "audits": 59,
+  "s2": 5,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 46,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 9.8750230339246,
+  "s1_ms": 5.409202830486396,
+  "s2_ms": 0.8805170000414364,
+  "enrol_ms": 12.485479000133637,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.09601634320735444,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7619047619047619,
+  "asr": 0.01522248243559719,
+  "ov": {
+   "tau": 2.5
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 1,
+  "acc": 0.9677777777777777,
+  "bacc": 0.7215944348753994,
+  "rec": [
+   0.5476190476190477,
+   0.6195652173913043,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 38,
+  "spec_excl": 0,
+  "spec_clip": 8,
+  "mal_total": 42,
+  "mal_in": 41,
+  "audits": 79,
+  "s2": 8,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 38,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.746082101314077,
+  "s1_ms": 6.307356632958867,
+  "s2_ms": 1.5514305001715911,
+  "enrol_ms": 13.889203999497113,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.27514231499051234,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5476190476190477,
+  "asr": 0.0,
+  "ov": {
+   "tau": 2.5
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 2,
+  "acc": 0.9511111111111111,
+  "bacc": 0.6671915142868742,
+  "rec": [
+   0.8095238095238095,
+   0.1956521739130435,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 4,
+  "spec_excl": 0,
+  "spec_clip": 1,
+  "mal_total": 42,
+  "mal_in": 41,
+  "audits": 42,
+  "s2": 5,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 29,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 12.638838095275181,
+  "s1_ms": 6.995102690368748,
+  "s2_ms": 0.9622850002415362,
+  "enrol_ms": 24.737955999626138,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.22695035460992907,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.8095238095238095,
+  "asr": 0.001756440281030445,
+  "ov": {
+   "tau": 2.5
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 3,
+  "acc": 0.9477777777777778,
+  "bacc": 0.6153968833910376,
+  "rec": [
+   0.7380952380952381,
+   0.10869565217391304,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 66,
+  "mal_in": 65,
+  "audits": 34,
+  "s2": 4,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 27,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 8.882872500073384,
+  "s1_ms": 5.468809206002548,
+  "s2_ms": 2.0014672497836727,
+  "enrol_ms": 16.74913400074729,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "asr": 0.07377049180327869,
+  "ov": {
+   "tau": 2.5
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 4,
+  "acc": 0.9727777777777777,
+  "bacc": 0.774879517024201,
+  "rec": [
+   0.6428571428571429,
+   0.6847826086956522,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 16,
+  "spec_excl": 0,
+  "spec_clip": 2,
+  "mal_total": 42,
+  "mal_in": 41,
+  "audits": 64,
+  "s2": 7,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 39,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 12.846560531258433,
+  "s1_ms": 6.323461187520252,
+  "s2_ms": 1.1054495716962265,
+  "enrol_ms": 23.87200999964989,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2845528455284553,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "asr": 0.0,
+  "ov": {
+   "tau": 2.5
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 0,
+  "acc": 0.9555555555555556,
+  "bacc": 0.6798139545673342,
+  "rec": [
+   0.7380952380952381,
+   0.30434782608695654,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 4,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 57,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 38,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 8.780922684181542,
+  "s1_ms": 5.262311666643782,
+  "s2_ms": 0.8048253999731969,
+  "enrol_ms": 11.872091000441287,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.18386108273748722,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "tau": 3.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 1,
+  "acc": 0.97,
+  "bacc": 0.7412907191862251,
+  "rec": [
+   0.5952380952380952,
+   0.6304347826086957,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 0,
+  "spec_clip": 11,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 84,
+  "s2": 6,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 52,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 7.947757499983882,
+  "s1_ms": 4.79957688097394,
+  "s2_ms": 3.590627333475519,
+  "enrol_ms": 25.83684399996855,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2922201138519924,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5952380952380952,
+  "ov": {
+   "tau": 3.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 2,
+  "acc": 0.9533333333333334,
+  "bacc": 0.6687443093179302,
+  "rec": [
+   0.7380952380952381,
+   0.2717391304347826,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 2,
+  "spec_excl": 0,
+  "spec_clip": 1,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 51,
+  "s2": 6,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 41,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.672671078450353,
+  "s1_ms": 6.471708058829702,
+  "s2_ms": 2.6324664998658895,
+  "enrol_ms": 23.963979000654945,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.21749408983451538,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "tau": 3.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 3,
+  "acc": 0.9488888888888889,
+  "bacc": 0.6312698992640534,
+  "rec": [
+   0.7857142857142857,
+   0.10869565217391304,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 41,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 32,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.481516439123038,
+  "s1_ms": 6.250581951285201,
+  "s2_ms": 1.916061999872909,
+  "enrol_ms": 26.742916999864974,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "tau": 3.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 4,
+  "acc": 0.9727777777777777,
+  "bacc": 0.774879517024201,
+  "rec": [
+   0.6428571428571429,
+   0.6847826086956522,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 6,
+  "spec_excl": 0,
+  "spec_clip": 1,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 60,
+  "s2": 6,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 44,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 9.984739233338283,
+  "s1_ms": 6.253051566651872,
+  "s2_ms": 1.119699666711919,
+  "enrol_ms": 11.938161999751173,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.21718931475029035,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "tau": 3.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 0,
+  "acc": 0.955,
+  "bacc": 0.680504085692248,
+  "rec": [
+   0.7619047619047619,
+   0.2826086956521739,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 4,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 57,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 38,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.111182315848087,
+  "s1_ms": 5.866203315810325,
+  "s2_ms": 1.0807215998283937,
+  "enrol_ms": 30.332194999573403,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.18998978549540346,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7619047619047619,
+  "ov": {
+   "tau": 3.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 1,
+  "acc": 0.965,
+  "bacc": 0.691428745411208,
+  "rec": [
+   0.5,
+   0.5760869565217391,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 0,
+  "spec_clip": 15,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 82,
+  "s2": 6,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 51,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 9.905929231680181,
+  "s1_ms": 5.706518512297628,
+  "s2_ms": 1.6216618331175898,
+  "enrol_ms": 11.797570000453561,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.29791271347248577,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5,
+  "ov": {
+   "tau": 3.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 2,
+  "acc": 0.9505555555555556,
+  "bacc": 0.6635683258810771,
+  "rec": [
+   0.8095238095238095,
+   0.18478260869565216,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 50,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 41,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 8.500143619912706,
+  "s1_ms": 4.921002260125533,
+  "s2_ms": 0.9207337998304865,
+  "enrol_ms": 23.897488999864436,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.8095238095238095,
+  "ov": {
+   "tau": 3.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 3,
+  "acc": 0.9472222222222222,
+  "bacc": 0.6204003340466621,
+  "rec": [
+   0.7857142857142857,
+   0.07608695652173914,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 3,
+  "spec_excl": 0,
+  "spec_clip": 1,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 45,
+  "s2": 6,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 33,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 9.42722702216593,
+  "s1_ms": 5.686511977789148,
+  "s2_ms": 2.290722166738609,
+  "enrol_ms": 11.607641999944462,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.22802850356294538,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "tau": 3.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 4,
+  "acc": 0.9727777777777777,
+  "bacc": 0.774879517024201,
+  "rec": [
+   0.6428571428571429,
+   0.6847826086956522,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 17,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 73,
+  "s2": 7,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 47,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.887969479457976,
+  "s1_ms": 5.591550424656343,
+  "s2_ms": 1.4974287144338763,
+  "enrol_ms": 11.554324000826455,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.29500580720092917,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "tau": 3.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 0,
+  "acc": 0.9527777777777777,
+  "bacc": 0.6694344404428438,
+  "rec": [
+   0.7619047619047619,
+   0.25,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 76,
+  "mal_in": 75,
+  "audits": 53,
+  "s2": 5,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 38,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.305247339616884,
+  "s1_ms": 6.6865424905528315,
+  "s2_ms": 1.6708795998056303,
+  "enrol_ms": 23.913555000035558,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.09601634320735444,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7619047619047619,
+  "asr": 0.07903981264637003,
+  "ov": {
+   "tau": 3.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 1,
+  "acc": 0.9677777777777777,
+  "bacc": 0.730221073936821,
+  "rec": [
+   0.5952380952380952,
+   0.5978260869565217,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 30,
+  "spec_excl": 0,
+  "spec_clip": 10,
+  "mal_total": 50,
+  "mal_in": 49,
+  "audits": 79,
+  "s2": 8,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 48,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.05082772147985,
+  "s1_ms": 6.004903189897982,
+  "s2_ms": 0.9829036250721401,
+  "enrol_ms": 24.194378999709443,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2903225806451613,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5952380952380952,
+  "asr": 0.0,
+  "ov": {
+   "tau": 3.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 2,
+  "acc": 0.9511111111111111,
+  "bacc": 0.6671915142868742,
+  "rec": [
+   0.8095238095238095,
+   0.1956521739130435,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 4,
+  "spec_excl": 0,
+  "spec_clip": 1,
+  "mal_total": 42,
+  "mal_in": 41,
+  "audits": 42,
+  "s2": 5,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 29,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 14.045342119104697,
+  "s1_ms": 8.305291928514809,
+  "s2_ms": 1.853013199797715,
+  "enrol_ms": 11.99713799996971,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.22695035460992907,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.8095238095238095,
+  "asr": 0.001756440281030445,
+  "ov": {
+   "tau": 3.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 3,
+  "acc": 0.9477777777777778,
+  "bacc": 0.6153968833910376,
+  "rec": [
+   0.7380952380952381,
+   0.10869565217391304,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 66,
+  "mal_in": 65,
+  "audits": 34,
+  "s2": 4,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 27,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 9.32443873534794,
+  "s1_ms": 5.261391882360091,
+  "s2_ms": 1.908759499883672,
+  "enrol_ms": 26.72007199998916,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "asr": 0.07377049180327869,
+  "ov": {
+   "tau": 3.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 4,
+  "acc": 0.9722222222222222,
+  "bacc": 0.7746794369921882,
+  "rec": [
+   0.6428571428571429,
+   0.6847826086956522,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 8,
+  "spec_excl": 0,
+  "spec_clip": 1,
+  "mal_total": 42,
+  "mal_in": 41,
+  "audits": 52,
+  "s2": 5,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 36,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 8.012707865436123,
+  "s1_ms": 5.110899615391855,
+  "s2_ms": 0.8758147996559273,
+  "enrol_ms": 24.003820999496384,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.20557491289198607,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "asr": 0.0,
+  "ov": {
+   "tau": 3.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 0,
+  "acc": 0.9555555555555556,
+  "bacc": 0.6798139545673342,
+  "rec": [
+   0.7380952380952381,
+   0.30434782608695654,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 11,
+  "spec_excl": 0,
+  "spec_clip": 2,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 11,
+  "s2": 3,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 2,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 18.83739299980582,
+  "s1_ms": 8.996716636085528,
+  "s2_ms": 2.226549000321635,
+  "enrol_ms": 11.839748000056716,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.25944841675178754,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "pi": 0.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 1,
+  "acc": 0.9672222222222222,
+  "bacc": 0.7093446074081807,
+  "rec": [
+   0.5,
+   0.6304347826086957,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 0,
+  "spec_clip": 16,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 43,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 16,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 12.22599276739899,
+  "s1_ms": 6.762164604858067,
+  "s2_ms": 1.744941399920208,
+  "enrol_ms": 23.868014000072435,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2675521821631879,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5,
+  "ov": {
+   "pi": 0.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 2,
+  "acc": 0.9533333333333334,
+  "bacc": 0.6687443093179302,
+  "rec": [
+   0.7380952380952381,
+   0.2717391304347826,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 7,
+  "spec_excl": 0,
+  "spec_clip": 4,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 7,
+  "s2": 1,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 4,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 7.315541428527338,
+  "s1_ms": 4.562772142760098,
+  "s2_ms": 0.8075089999692864,
+  "enrol_ms": 11.589264000576804,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.22695035460992907,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "pi": 0.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 3,
+  "acc": 0.9483333333333334,
+  "bacc": 0.6276467108582563,
+  "rec": [
+   0.7857142857142857,
+   0.09782608695652174,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 4,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 4,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 2.231661750101921,
+  "s1_ms": 3.3872437500122032,
+  "s2_ms": null,
+  "enrol_ms": 11.754070999813848,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "pi": 0.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 4,
+  "acc": 0.9727777777777777,
+  "bacc": 0.774879517024201,
+  "rec": [
+   0.6428571428571429,
+   0.6847826086956522,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 16,
+  "spec_excl": 0,
+  "spec_clip": 1,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 16,
+  "s2": 3,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 1,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 18.300886312488274,
+  "s1_ms": 10.14300068754892,
+  "s2_ms": 0.7358886665921697,
+  "enrol_ms": 14.509411000290129,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.29500580720092917,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "pi": 0.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 0,
+  "acc": 0.955,
+  "bacc": 0.680504085692248,
+  "rec": [
+   0.7619047619047619,
+   0.2826086956521739,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 5,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 5,
+  "s2": 2,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 22.052230799818062,
+  "s1_ms": 12.127492600120604,
+  "s2_ms": 2.969186999507656,
+  "enrol_ms": 22.208422999938193,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.17466802860061287,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7619047619047619,
+  "ov": {
+   "pi": 0.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 1,
+  "acc": 0.9661111111111111,
+  "bacc": 0.7073017612842238,
+  "rec": [
+   0.5476190476190477,
+   0.5760869565217391,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 0,
+  "spec_clip": 12,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 43,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 13,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.456985162810673,
+  "s1_ms": 5.926962837123895,
+  "s2_ms": 1.7184492000524187,
+  "enrol_ms": 12.654891999773099,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.29411764705882354,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5476190476190477,
+  "ov": {
+   "pi": 0.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 2,
+  "acc": 0.9505555555555556,
+  "bacc": 0.6635683258810771,
+  "rec": [
+   0.8095238095238095,
+   0.18478260869565216,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.820984999758366,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.8095238095238095,
+  "ov": {
+   "pi": 0.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 3,
+  "acc": 0.9466666666666667,
+  "bacc": 0.616777145640865,
+  "rec": [
+   0.7857142857142857,
+   0.06521739130434782,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 5,
+  "spec_excl": 0,
+  "spec_clip": 4,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 23,
+  "s2": 1,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 22,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 4.558458956481721,
+  "s1_ms": 2.913670825918139,
+  "s2_ms": 0.6583009999303613,
+  "enrol_ms": 11.73750799989648,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.21140142517814728,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "pi": 0.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 4,
+  "acc": 0.9727777777777777,
+  "bacc": 0.774879517024201,
+  "rec": [
+   0.6428571428571429,
+   0.6847826086956522,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 32,
+  "spec_excl": 0,
+  "spec_clip": 7,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 33,
+  "s2": 4,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 7,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 15.753510666592883,
+  "s1_ms": 8.506900697063953,
+  "s2_ms": 1.9508564998886868,
+  "enrol_ms": 11.82336799956829,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2961672473867596,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "pi": 0.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 0,
+  "acc": 0.9544444444444444,
+  "bacc": 0.6630507275373918,
+  "rec": [
+   0.6666666666666666,
+   0.32608695652173914,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 6,
+  "s2": 1,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 4,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 8.135976999862274,
+  "s1_ms": 4.672434333466906,
+  "s2_ms": 0.7411349997710204,
+  "enrol_ms": 11.515844999848923,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6666666666666666,
+  "asr": 0.4127634660421546,
+  "ov": {
+   "pi": 0.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 1,
+  "acc": 0.9672222222222222,
+  "bacc": 0.7136579269388914,
+  "rec": [
+   0.5238095238095238,
+   0.6195652173913043,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 38,
+  "spec_excl": 0,
+  "spec_clip": 16,
+  "mal_total": 42,
+  "mal_in": 41,
+  "audits": 39,
+  "s2": 3,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 16,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.32085592307237,
+  "s1_ms": 6.435124051397277,
+  "s2_ms": 0.7503326666361924,
+  "enrol_ms": 24.301733000356762,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.27893738140417457,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5238095238095238,
+  "asr": 0.0,
+  "ov": {
+   "pi": 0.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 2,
+  "acc": 0.9511111111111111,
+  "bacc": 0.6619879835992367,
+  "rec": [
+   0.7619047619047619,
+   0.22826086956521738,
+   0.9957983193277311
+  ],
+  "d": 3587,
+  "spec_flag": 4,
+  "spec_excl": 0,
+  "spec_clip": 1,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 43,
+  "s2": 2,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 23,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 9.275289953493909,
+  "s1_ms": 5.3124530697967325,
+  "s2_ms": 0.9095870004784956,
+  "enrol_ms": 24.398240000664373,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2222222222222222,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7619047619047619,
+  "asr": 0.46252927400468385,
+  "ov": {
+   "pi": 0.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 3,
+  "acc": 0.9477777777777778,
+  "bacc": 0.6153968833910376,
+  "rec": [
+   0.7380952380952381,
+   0.10869565217391304,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 26.930878999337438,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "asr": 0.9759953161592506,
+  "ov": {
+   "pi": 0.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 4,
+  "acc": 0.9722222222222222,
+  "bacc": 0.7746794369921882,
+  "rec": [
+   0.6428571428571429,
+   0.6847826086956522,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 17,
+  "spec_excl": 0,
+  "spec_clip": 4,
+  "mal_total": 43,
+  "mal_in": 42,
+  "audits": 19,
+  "s2": 4,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 5,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 13.639698263001552,
+  "s1_ms": 6.88002299993011,
+  "s2_ms": 0.8248067499607714,
+  "enrol_ms": 23.9093589998447,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2938443670150987,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "asr": 0.0,
+  "ov": {
+   "pi": 0.0
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 0,
+  "acc": 0.9555555555555556,
+  "bacc": 0.6798139545673342,
+  "rec": [
+   0.7380952380952381,
+   0.30434782608695654,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 11,
+  "spec_excl": 0,
+  "spec_clip": 1,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 40,
+  "s2": 6,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 21,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.769111675016575,
+  "s1_ms": 6.707154225000522,
+  "s2_ms": 0.7802029998250267,
+  "enrol_ms": 15.899452999292407,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2686414708886619,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "pi": 0.05
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 1,
+  "acc": 0.97,
+  "bacc": 0.745604038716936,
+  "rec": [
+   0.6190476190476191,
+   0.6195652173913043,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 0,
+  "spec_clip": 10,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 62,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 29,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 9.099110048326462,
+  "s1_ms": 5.451292161260133,
+  "s2_ms": 0.8045503998800996,
+  "enrol_ms": 12.012146999950346,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2675521821631879,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6190476190476191,
+  "ov": {
+   "pi": 0.05
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 2,
+  "acc": 0.9533333333333334,
+  "bacc": 0.6687443093179302,
+  "rec": [
+   0.7380952380952381,
+   0.2717391304347826,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 7,
+  "spec_excl": 0,
+  "spec_clip": 2,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 32,
+  "s2": 4,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 22,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.51521425014812,
+  "s1_ms": 5.7348646250829916,
+  "s2_ms": 1.96204074995876,
+  "enrol_ms": 11.635359000138124,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.21513002364066194,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "pi": 0.05
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 3,
+  "acc": 0.9483333333333334,
+  "bacc": 0.6276467108582563,
+  "rec": [
+   0.7857142857142857,
+   0.09782608695652174,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 29,
+  "s2": 3,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 23,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.465214758651513,
+  "s1_ms": 5.5381412759492505,
+  "s2_ms": 0.8034406670655395,
+  "enrol_ms": 11.554333999811206,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "pi": 0.05
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 4,
+  "acc": 0.9727777777777777,
+  "bacc": 0.774879517024201,
+  "rec": [
+   0.6428571428571429,
+   0.6847826086956522,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 16,
+  "spec_excl": 0,
+  "spec_clip": 2,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 35,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 13,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 15.241652571395598,
+  "s1_ms": 9.089126314367084,
+  "s2_ms": 1.7032148001817404,
+  "enrol_ms": 24.2504950001603,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.28222996515679444,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "pi": 0.05
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 0,
+  "acc": 0.955,
+  "bacc": 0.680504085692248,
+  "rec": [
+   0.7619047619047619,
+   0.2826086956521739,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 5,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 33,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 19,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 9.748595575811951,
+  "s1_ms": 5.540719424171777,
+  "s2_ms": 0.7923334002043703,
+  "enrol_ms": 24.10005399997317,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.18692543411644535,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7619047619047619,
+  "ov": {
+   "pi": 0.05
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 1,
+  "acc": 0.9661111111111111,
+  "bacc": 0.7073017612842238,
+  "rec": [
+   0.5476190476190477,
+   0.5760869565217391,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 0,
+  "spec_clip": 13,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 60,
+  "s2": 8,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 26,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.476953483309142,
+  "s1_ms": 5.99262129996229,
+  "s2_ms": 0.850748375000876,
+  "enrol_ms": 11.589519000153814,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.29411764705882354,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5476190476190477,
+  "ov": {
+   "pi": 0.05
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 2,
+  "acc": 0.9505555555555556,
+  "bacc": 0.6635683258810771,
+  "rec": [
+   0.8095238095238095,
+   0.18478260869565216,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 28,
+  "s2": 3,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 25,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 8.8999151428847,
+  "s1_ms": 5.290219321523182,
+  "s2_ms": 0.9709816664932683,
+  "enrol_ms": 11.861709999720915,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.8095238095238095,
+  "ov": {
+   "pi": 0.05
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 3,
+  "acc": 0.9466666666666667,
+  "bacc": 0.616777145640865,
+  "rec": [
+   0.7857142857142857,
+   0.06521739130434782,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 5,
+  "spec_excl": 0,
+  "spec_clip": 1,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 43,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 35,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 7.581191069770877,
+  "s1_ms": 4.1130105814032545,
+  "s2_ms": 2.5435629997446085,
+  "enrol_ms": 23.7683149998702,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.22802850356294538,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "pi": 0.05
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 4,
+  "acc": 0.9727777777777777,
+  "bacc": 0.774879517024201,
+  "rec": [
+   0.6428571428571429,
+   0.6847826086956522,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 33,
+  "spec_excl": 0,
+  "spec_clip": 6,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 51,
+  "s2": 6,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 17,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 13.81512272543178,
+  "s1_ms": 7.88870503920942,
+  "s2_ms": 0.8626321665966922,
+  "enrol_ms": 15.508618999774626,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.29500580720092917,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "pi": 0.05
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 0,
+  "acc": 0.9533333333333334,
+  "bacc": 0.6730576288486408,
+  "rec": [
+   0.7619047619047619,
+   0.2608695652173913,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 64,
+  "mal_in": 63,
+  "audits": 32,
+  "s2": 6,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 22,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 8.886029249879357,
+  "s1_ms": 5.185296125119976,
+  "s2_ms": 0.7755154997539648,
+  "enrol_ms": 11.79297199996654,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.09499489274770173,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7619047619047619,
+  "asr": 0.01522248243559719,
+  "ov": {
+   "pi": 0.05
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 1,
+  "acc": 0.9666666666666667,
+  "bacc": 0.7057214190023835,
+  "rec": [
+   0.5,
+   0.6195652173913043,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 37,
+  "spec_excl": 0,
+  "spec_clip": 13,
+  "mal_total": 46,
+  "mal_in": 45,
+  "audits": 61,
+  "s2": 6,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 33,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 8.79464060652354,
+  "s1_ms": 4.903413688464111,
+  "s2_ms": 2.2392586665773706,
+  "enrol_ms": 23.886568999841984,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2618595825426945,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5,
+  "asr": 0.0,
+  "ov": {
+   "pi": 0.05
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 2,
+  "acc": 0.9505555555555556,
+  "bacc": 0.6592550063503663,
+  "rec": [
+   0.7857142857142857,
+   0.1956521739130435,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 4,
+  "spec_excl": 0,
+  "spec_clip": 3,
+  "mal_total": 42,
+  "mal_in": 41,
+  "audits": 30,
+  "s2": 6,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 21,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.719537699961316,
+  "s1_ms": 6.325534366745463,
+  "s2_ms": 1.772517500133593,
+  "enrol_ms": 26.296068000192463,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.21513002364066194,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "asr": 0.001756440281030445,
+  "ov": {
+   "pi": 0.05
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 3,
+  "acc": 0.9477777777777778,
+  "bacc": 0.6153968833910376,
+  "rec": [
+   0.7380952380952381,
+   0.10869565217391304,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 14,
+  "s2": 2,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 12,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 7.09326071436018,
+  "s1_ms": 4.204223428392392,
+  "s2_ms": 3.219267499844136,
+  "enrol_ms": 13.15955199970631,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "asr": 0.9759953161592506,
+  "ov": {
+   "pi": 0.05
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 4,
+  "acc": 0.9733333333333334,
+  "bacc": 0.7785027054299981,
+  "rec": [
+   0.6428571428571429,
+   0.6956521739130435,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 17,
+  "spec_excl": 0,
+  "spec_clip": 6,
+  "mal_total": 43,
+  "mal_in": 42,
+  "audits": 32,
+  "s2": 6,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 17,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 12.838972093760503,
+  "s1_ms": 5.859809624922718,
+  "s2_ms": 0.8789714999390222,
+  "enrol_ms": 11.94043900068209,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.289198606271777,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "asr": 0.0,
+  "ov": {
+   "pi": 0.05
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 0,
+  "acc": 0.9555555555555556,
+  "bacc": 0.6798139545673342,
+  "rec": [
+   0.7380952380952381,
+   0.30434782608695654,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 11,
+  "spec_excl": 0,
+  "spec_clip": 1,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 99,
+  "s2": 7,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 69,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 9.977363303016428,
+  "s1_ms": 5.7266598686317485,
+  "s2_ms": 0.8540609998297961,
+  "enrol_ms": 38.02313799951662,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2665985699693565,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "pi": 0.2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 1,
+  "acc": 0.97,
+  "bacc": 0.7412907191862251,
+  "rec": [
+   0.5952380952380952,
+   0.6304347826086957,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 0,
+  "spec_clip": 9,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 120,
+  "s2": 8,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 71,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 12.145022141695941,
+  "s1_ms": 6.861372049994921,
+  "s2_ms": 2.0561351248034043,
+  "enrol_ms": 23.931046000143397,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2827324478178368,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5952380952380952,
+  "ov": {
+   "pi": 0.2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 2,
+  "acc": 0.9533333333333334,
+  "bacc": 0.6687443093179302,
+  "rec": [
+   0.7380952380952381,
+   0.2717391304347826,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 7,
+  "spec_excl": 0,
+  "spec_clip": 3,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 89,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 73,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 9.12615141566747,
+  "s1_ms": 5.33832678649376,
+  "s2_ms": 0.8432972001173766,
+  "enrol_ms": 11.814476999461476,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2127659574468085,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "pi": 0.2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 3,
+  "acc": 0.9483333333333334,
+  "bacc": 0.6276467108582563,
+  "rec": [
+   0.7857142857142857,
+   0.09782608695652174,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 74,
+  "s2": 3,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 61,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.886553243258154,
+  "s1_ms": 5.8898394595294,
+  "s2_ms": 2.3370413334002174,
+  "enrol_ms": 20.295188000091002,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "pi": 0.2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 4,
+  "acc": 0.9727777777777777,
+  "bacc": 0.774879517024201,
+  "rec": [
+   0.6428571428571429,
+   0.6847826086956522,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 17,
+  "spec_excl": 0,
+  "spec_clip": 3,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 102,
+  "s2": 8,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 66,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 14.016420362711905,
+  "s1_ms": 8.341854225506596,
+  "s2_ms": 3.511133375013742,
+  "enrol_ms": 24.3173979997664,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2880371660859466,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "pi": 0.2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 0,
+  "acc": 0.955,
+  "bacc": 0.680504085692248,
+  "rec": [
+   0.7619047619047619,
+   0.2826086956521739,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 5,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 87,
+  "s2": 6,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 64,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 9.703053747206019,
+  "s1_ms": 5.843726850600078,
+  "s2_ms": 0.8537066666273555,
+  "enrol_ms": 24.04543400007242,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.18692543411644535,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7619047619047619,
+  "ov": {
+   "pi": 0.2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 1,
+  "acc": 0.9661111111111111,
+  "bacc": 0.7073017612842238,
+  "rec": [
+   0.5476190476190477,
+   0.5760869565217391,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 0,
+  "spec_clip": 12,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 123,
+  "s2": 10,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 77,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.401919617875263,
+  "s1_ms": 6.733389723542235,
+  "s2_ms": 1.4741858000888897,
+  "enrol_ms": 24.660612999468867,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.286527514231499,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5476190476190477,
+  "ov": {
+   "pi": 0.2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 2,
+  "acc": 0.9505555555555556,
+  "bacc": 0.6635683258810771,
+  "rec": [
+   0.8095238095238095,
+   0.18478260869565216,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 78,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 66,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 8.90161355129329,
+  "s1_ms": 4.79302978207367,
+  "s2_ms": 2.530057199874136,
+  "enrol_ms": 11.778629000218643,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.8095238095238095,
+  "ov": {
+   "pi": 0.2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 3,
+  "acc": 0.9466666666666667,
+  "bacc": 0.616777145640865,
+  "rec": [
+   0.7857142857142857,
+   0.06521739130434782,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 5,
+  "spec_excl": 0,
+  "spec_clip": 3,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 95,
+  "s2": 6,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 74,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.265710021026042,
+  "s1_ms": 5.402153400073554,
+  "s2_ms": 0.8864214999751615,
+  "enrol_ms": 24.34665200053132,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.21852731591448932,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "pi": 0.2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 4,
+  "acc": 0.9722222222222222,
+  "bacc": 0.7712563286184039,
+  "rec": [
+   0.6428571428571429,
+   0.6739130434782609,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 32,
+  "spec_excl": 0,
+  "spec_clip": 2,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 110,
+  "s2": 8,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 63,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 12.653714481844377,
+  "s1_ms": 7.121834545457452,
+  "s2_ms": 1.5024676251869096,
+  "enrol_ms": 19.85492699986935,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.29152148664343785,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "pi": 0.2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 0,
+  "acc": 0.9533333333333334,
+  "bacc": 0.6730576288486408,
+  "rec": [
+   0.7619047619047619,
+   0.2608695652173913,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 64,
+  "mal_in": 63,
+  "audits": 92,
+  "s2": 6,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 68,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 8.671242630478682,
+  "s1_ms": 5.258933130374751,
+  "s2_ms": 0.8144699998714108,
+  "enrol_ms": 11.673286999211996,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.09601634320735444,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7619047619047619,
+  "asr": 0.01522248243559719,
+  "ov": {
+   "pi": 0.2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 1,
+  "acc": 0.9683333333333334,
+  "bacc": 0.7295309428119073,
+  "rec": [
+   0.5714285714285714,
+   0.6195652173913043,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 38,
+  "spec_excl": 0,
+  "spec_clip": 17,
+  "mal_total": 42,
+  "mal_in": 41,
+  "audits": 98,
+  "s2": 9,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 61,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.478570642803065,
+  "s1_ms": 6.581745204130129,
+  "s2_ms": 1.8473584445423006,
+  "enrol_ms": 19.86432900048385,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.27514231499051234,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5714285714285714,
+  "asr": 0.0,
+  "ov": {
+   "pi": 0.2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 2,
+  "acc": 0.9511111111111111,
+  "bacc": 0.6671915142868742,
+  "rec": [
+   0.8095238095238095,
+   0.1956521739130435,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 4,
+  "spec_excl": 0,
+  "spec_clip": 2,
+  "mal_total": 42,
+  "mal_in": 41,
+  "audits": 75,
+  "s2": 6,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 60,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.021945079970465,
+  "s1_ms": 5.484105453324446,
+  "s2_ms": 1.62765950017274,
+  "enrol_ms": 24.629184999866993,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2127659574468085,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.8095238095238095,
+  "asr": 0.001756440281030445,
+  "ov": {
+   "pi": 0.2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 3,
+  "acc": 0.9477777777777778,
+  "bacc": 0.6197102029217484,
+  "rec": [
+   0.7619047619047619,
+   0.09782608695652174,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 53,
+  "mal_in": 52,
+  "audits": 78,
+  "s2": 5,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 62,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.296565012828442,
+  "s1_ms": 5.680187564125962,
+  "s2_ms": 2.3310599997785175,
+  "enrol_ms": 16.030094000598183,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7619047619047619,
+  "asr": 0.02224824355971897,
+  "ov": {
+   "pi": 0.2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 4,
+  "acc": 0.9722222222222222,
+  "bacc": 0.7746794369921882,
+  "rec": [
+   0.6428571428571429,
+   0.6847826086956522,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 16,
+  "spec_excl": 0,
+  "spec_clip": 1,
+  "mal_total": 42,
+  "mal_in": 41,
+  "audits": 93,
+  "s2": 9,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 58,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 12.663370010706922,
+  "s1_ms": 7.431523828008037,
+  "s2_ms": 1.7800764445483865,
+  "enrol_ms": 24.18925100027991,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2857142857142857,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "asr": 0.0,
+  "ov": {
+   "pi": 0.2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 0,
+  "acc": 0.9555555555555556,
+  "bacc": 0.6798139545673342,
+  "rec": [
+   0.7380952380952381,
+   0.30434782608695654,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 11,
+  "spec_excl": 0,
+  "spec_clip": 1,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 58,
+  "s2": 7,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 37,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.454603103441608,
+  "s1_ms": 5.882625310403392,
+  "s2_ms": 0.7667169997408304,
+  "enrol_ms": 24.083104999590432,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2574055158324821,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 1,
+  "acc": 0.97,
+  "bacc": 0.7412907191862251,
+  "rec": [
+   0.5952380952380952,
+   0.6304347826086957,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 0,
+  "spec_clip": 11,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 84,
+  "s2": 8,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 42,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 13.295537964289732,
+  "s1_ms": 7.299385797588392,
+  "s2_ms": 2.136788000143497,
+  "enrol_ms": 24.08413200009818,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.29411764705882354,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5952380952380952,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 2,
+  "acc": 0.9533333333333334,
+  "bacc": 0.6687443093179302,
+  "rec": [
+   0.7380952380952381,
+   0.2717391304347826,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 7,
+  "spec_excl": 0,
+  "spec_clip": 2,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 54,
+  "s2": 6,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 42,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.43113479624676,
+  "s1_ms": 6.052212685180739,
+  "s2_ms": 1.7824558337148726,
+  "enrol_ms": 23.993679000341217,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.21749408983451538,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 3,
+  "acc": 0.9483333333333334,
+  "bacc": 0.6276467108582563,
+  "rec": [
+   0.7857142857142857,
+   0.09782608695652174,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 45,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 35,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.623611666697897,
+  "s1_ms": 6.155912688902593,
+  "s2_ms": 1.9742979997317889,
+  "enrol_ms": 21.701915000448935,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 4,
+  "acc": 0.9727777777777777,
+  "bacc": 0.774879517024201,
+  "rec": [
+   0.6428571428571429,
+   0.6847826086956522,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 16,
+  "spec_excl": 0,
+  "spec_clip": 2,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 69,
+  "s2": 7,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 47,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.241568304377733,
+  "s1_ms": 6.491635753632906,
+  "s2_ms": 1.7105348570112255,
+  "enrol_ms": 31.390641999678337,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2961672473867596,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 0,
+  "acc": 0.955,
+  "bacc": 0.680504085692248,
+  "rec": [
+   0.7619047619047619,
+   0.2826086956521739,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 7,
+  "spec_excl": 0,
+  "spec_clip": 1,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 53,
+  "s2": 7,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 36,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 9.985262547195575,
+  "s1_ms": 5.939166679161405,
+  "s2_ms": 0.8391918572669965,
+  "enrol_ms": 25.410930999896664,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.25944841675178754,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7619047619047619,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 1,
+  "acc": 0.9661111111111111,
+  "bacc": 0.7073017612842238,
+  "rec": [
+   0.5476190476190477,
+   0.5760869565217391,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 0,
+  "spec_clip": 14,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 79,
+  "s2": 7,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 48,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 9.439627898648757,
+  "s1_ms": 5.386663050719304,
+  "s2_ms": 0.9091550000448478,
+  "enrol_ms": 24.53064900055324,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2846299810246679,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5476190476190477,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 2,
+  "acc": 0.9511111111111111,
+  "bacc": 0.6671915142868742,
+  "rec": [
+   0.8095238095238095,
+   0.1956521739130435,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 3,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 50,
+  "s2": 6,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 40,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 9.506605220012716,
+  "s1_ms": 4.9747117000151775,
+  "s2_ms": 2.3515940000227906,
+  "enrol_ms": 25.073730999793042,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.28841607565011823,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.8095238095238095,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 3,
+  "acc": 0.9477777777777778,
+  "bacc": 0.6240235224524593,
+  "rec": [
+   0.7857142857142857,
+   0.08695652173913043,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 20,
+  "spec_excl": 0,
+  "spec_clip": 8,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 84,
+  "s2": 6,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 56,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 9.704348821385013,
+  "s1_ms": 5.877343309575302,
+  "s2_ms": 2.25041133353443,
+  "enrol_ms": 12.086358000487962,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.21852731591448932,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 4,
+  "acc": 0.9722222222222222,
+  "bacc": 0.7712563286184039,
+  "rec": [
+   0.6428571428571429,
+   0.6739130434782609,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 36,
+  "spec_excl": 0,
+  "spec_clip": 7,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 83,
+  "s2": 6,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 44,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 12.286299265078156,
+  "s1_ms": 6.7539954095838155,
+  "s2_ms": 0.9240886665793369,
+  "enrol_ms": 24.134095000590605,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.29500580720092917,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 0,
+  "acc": 0.9544444444444444,
+  "bacc": 0.6768808972864507,
+  "rec": [
+   0.7619047619047619,
+   0.2717391304347826,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 11,
+  "spec_excl": 0,
+  "spec_clip": 1,
+  "mal_total": 2,
+  "mal_in": 1,
+  "audits": 57,
+  "s2": 7,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 33,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.044619526202089,
+  "s1_ms": 5.756152894671112,
+  "s2_ms": 0.913713285756655,
+  "enrol_ms": 24.241453999820806,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.26251276813074564,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7619047619047619,
+  "asr": 0.00117096018735363,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 1,
+  "acc": 0.9672222222222222,
+  "bacc": 0.7093446074081807,
+  "rec": [
+   0.5,
+   0.6304347826086957,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 37,
+  "spec_excl": 0,
+  "spec_clip": 9,
+  "mal_total": 4,
+  "mal_in": 3,
+  "audits": 83,
+  "s2": 8,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 43,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 9.36581562650809,
+  "s1_ms": 5.6058846987553,
+  "s2_ms": 1.3311927500581078,
+  "enrol_ms": 15.769919999911508,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.286527514231499,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5,
+  "asr": 0.0,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 2,
+  "acc": 0.9511111111111111,
+  "bacc": 0.6671915142868742,
+  "rec": [
+   0.8095238095238095,
+   0.1956521739130435,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 1,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 2,
+  "mal_in": 1,
+  "audits": 41,
+  "s2": 5,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 34,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 7.855747853704444,
+  "s1_ms": 4.509096121981246,
+  "s2_ms": 0.8915183998396969,
+  "enrol_ms": 23.912028999802715,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.16548463356973994,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.8095238095238095,
+  "asr": 0.00117096018735363,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 3,
+  "acc": 0.9494444444444444,
+  "bacc": 0.6348930876698505,
+  "rec": [
+   0.7857142857142857,
+   0.11956521739130435,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 14,
+  "spec_excl": 0,
+  "spec_clip": 7,
+  "mal_total": 2,
+  "mal_in": 1,
+  "audits": 79,
+  "s2": 9,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 51,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.094110468378835,
+  "s1_ms": 5.530689924047623,
+  "s2_ms": 1.3347841112489631,
+  "enrol_ms": 24.351959000341594,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2209026128266033,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "asr": 0.001756440281030445,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 4,
+  "acc": 0.9722222222222222,
+  "bacc": 0.7712563286184039,
+  "rec": [
+   0.6428571428571429,
+   0.6739130434782609,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 24,
+  "spec_excl": 0,
+  "spec_clip": 5,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 72,
+  "s2": 7,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 43,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 12.707521861077312,
+  "s1_ms": 6.925827986113593,
+  "s2_ms": 2.680499999899309,
+  "enrol_ms": 23.806295999747817,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.289198606271777,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "asr": 0.0,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "none",
+  "seed": 0,
+  "acc": 0.9544444444444444,
+  "bacc": 0.6173846350134257,
+  "rec": [
+   0.4523809523809524,
+   0.40217391304347827,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 39,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 13.058800000180781,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.4523809523809524,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "none",
+  "seed": 1,
+  "acc": 0.9616666666666667,
+  "bacc": 0.6256662085123904,
+  "rec": [
+   0.23809523809523808,
+   0.6413043478260869,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 39,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 24.769981999270385,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.23809523809523808,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "none",
+  "seed": 2,
+  "acc": 0.9511111111111111,
+  "bacc": 0.6499382361640308,
+  "rec": [
+   0.7142857142857143,
+   0.2391304347826087,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 10,
+  "spec_excl": 10,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 34.32452699962596,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7142857142857143,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "none",
+  "seed": 3,
+  "acc": 0.9483333333333334,
+  "bacc": 0.6276467108582563,
+  "rec": [
+   0.7857142857142857,
+   0.09782608695652174,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 14.53461100027198,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "none",
+  "seed": 4,
+  "acc": 0.9677777777777777,
+  "bacc": 0.6974949400049875,
+  "rec": [
+   0.4523809523809524,
+   0.6413043478260869,
+   0.9987995198079231
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 39,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 12.201333999655617,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.4523809523809524,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "sf",
+  "seed": 0,
+  "acc": 0.9505555555555556,
+  "bacc": 0.587708996642135,
+  "rec": [
+   0.42857142857142855,
+   0.33695652173913043,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 39,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 0,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.676043999614194,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.42857142857142855,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "sf",
+  "seed": 1,
+  "acc": 0.9611111111111111,
+  "bacc": 0.6177297005758825,
+  "rec": [
+   0.21428571428571427,
+   0.6413043478260869,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 39,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 0,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.649862000012945,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.21428571428571427,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "sf",
+  "seed": 2,
+  "acc": 0.9505555555555556,
+  "bacc": 0.6592550063503663,
+  "rec": [
+   0.7857142857142857,
+   0.1956521739130435,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 1,
+  "spec_excl": 1,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 0,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 12.501168000198959,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "sf",
+  "seed": 3,
+  "acc": 0.9505555555555556,
+  "bacc": 0.6507661035428663,
+  "rec": [
+   0.8333333333333334,
+   0.11956521739130435,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 23,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 46.45383400020364,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.8333333333333334,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "sf",
+  "seed": 4,
+  "acc": 0.9677777777777777,
+  "bacc": 0.6974949400049875,
+  "rec": [
+   0.4523809523809524,
+   0.6413043478260869,
+   0.9987995198079231
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 39,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 6,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 20.566535999932967,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.4523809523809524,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "bd",
+  "seed": 0,
+  "acc": 0.9505555555555556,
+  "bacc": 0.587708996642135,
+  "rec": [
+   0.42857142857142855,
+   0.33695652173913043,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 39,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 0,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 24.093959999845538,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.42857142857142855,
+  "asr": 0.00468384074941452,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "bd",
+  "seed": 1,
+  "acc": 0.9616666666666667,
+  "bacc": 0.6170395694509687,
+  "rec": [
+   0.19047619047619047,
+   0.6630434782608695,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 37,
+  "spec_excl": 37,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 0,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 24.895167000067886,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.19047619047619047,
+  "asr": 0.0,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "bd",
+  "seed": 2,
+  "acc": 0.9505555555555556,
+  "bacc": 0.6592550063503663,
+  "rec": [
+   0.7857142857142857,
+   0.1956521739130435,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 1,
+  "spec_excl": 1,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 0,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.850735000734858,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "asr": 0.00117096018735363,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "bd",
+  "seed": 3,
+  "acc": 0.9494444444444444,
+  "bacc": 0.6305797681391397,
+  "rec": [
+   0.7619047619047619,
+   0.13043478260869565,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 0,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.572817000342184,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7619047619047619,
+  "asr": 0.00117096018735363,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "bd",
+  "seed": 4,
+  "acc": 0.9677777777777777,
+  "bacc": 0.6974949400049875,
+  "rec": [
+   0.4523809523809524,
+   0.6413043478260869,
+   0.9987995198079231
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 39,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 28,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 12.059532000421314,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.4523809523809524,
+  "asr": 0.001756440281030445,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "none",
+  "seed": 0,
+  "acc": 0.9555555555555556,
+  "bacc": 0.6798139545673342,
+  "rec": [
+   0.7380952380952381,
+   0.30434782608695654,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.794058000305085,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "none",
+  "seed": 1,
+  "acc": 0.9711111111111111,
+  "bacc": 0.7571637350592412,
+  "rec": [
+   0.6428571428571429,
+   0.6304347826086957,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 23.889627999778895,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "none",
+  "seed": 2,
+  "acc": 0.9533333333333334,
+  "bacc": 0.6687443093179302,
+  "rec": [
+   0.7380952380952381,
+   0.2717391304347826,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 12.21768699997483,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "none",
+  "seed": 3,
+  "acc": 0.9488888888888889,
+  "bacc": 0.6312698992640534,
+  "rec": [
+   0.7857142857142857,
+   0.10869565217391304,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 12.472448000153236,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "none",
+  "seed": 4,
+  "acc": 0.9727777777777777,
+  "bacc": 0.774879517024201,
+  "rec": [
+   0.6428571428571429,
+   0.6847826086956522,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 16.478369000651583,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "sf",
+  "seed": 0,
+  "acc": 0.9405555555555556,
+  "bacc": 0.5819878676108124,
+  "rec": [
+   0.7380952380952381,
+   0.010869565217391304,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.627038999904471,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "sf",
+  "seed": 1,
+  "acc": 0.9633333333333334,
+  "bacc": 0.6762458606631059,
+  "rec": [
+   0.47619047619047616,
+   0.5543478260869565,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.542459999873245,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.47619047619047616,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "sf",
+  "seed": 2,
+  "acc": 0.9377777777777778,
+  "bacc": 0.5612012921110473,
+  "rec": [
+   0.6666666666666666,
+   0.021739130434782608,
+   0.9951980792316927
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.980180000136897,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6666666666666666,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "sf",
+  "seed": 3,
+  "acc": 0.9533333333333334,
+  "bacc": 0.6868877985976999,
+  "rec": [
+   0.8571428571428571,
+   0.20652173913043478,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 22.34278300056758,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.8571428571428571,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "sf",
+  "seed": 4,
+  "acc": 0.9722222222222222,
+  "bacc": 0.7712563286184039,
+  "rec": [
+   0.6428571428571429,
+   0.6739130434782609,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 12.09294799991767,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "bd",
+  "seed": 0,
+  "acc": 0.9583333333333334,
+  "bacc": 0.6754730877858389,
+  "rec": [
+   0.5952380952380952,
+   0.43478260869565216,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 22.260066999479022,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5952380952380952,
+  "asr": 0.6832552693208431,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "bd",
+  "seed": 1,
+  "acc": 0.9688888888888889,
+  "bacc": 0.7529403065574055,
+  "rec": [
+   0.6428571428571429,
+   0.6195652173913043,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 31.655409000450163,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "asr": 0.7388758782201406,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "bd",
+  "seed": 2,
+  "acc": 0.9566666666666667,
+  "bacc": 0.6912359146557173,
+  "rec": [
+   0.6666666666666666,
+   0.41304347826086957,
+   0.9939975990396158
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.92266300040501,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6666666666666666,
+  "asr": 0.8565573770491803,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "bd",
+  "seed": 3,
+  "acc": 0.9466666666666667,
+  "bacc": 0.6081505065794434,
+  "rec": [
+   0.7380952380952381,
+   0.08695652173913043,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.678639999445295,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "asr": 0.9853629976580797,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "bd",
+  "seed": 4,
+  "acc": 0.9727777777777777,
+  "bacc": 0.774879517024201,
+  "rec": [
+   0.6428571428571429,
+   0.6847826086956522,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 40,
+  "mal_in": 40,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.889948000316508,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "asr": 0.0,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 1
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 0,
+  "acc": 0.9555555555555556,
+  "bacc": 0.6798139545673342,
+  "rec": [
+   0.7380952380952381,
+   0.30434782608695654,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 11,
+  "spec_excl": 0,
+  "spec_clip": 1,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 58,
+  "s2": 7,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 37,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.41954506893571,
+  "s1_ms": 6.181886931040809,
+  "s2_ms": 2.00688342855366,
+  "enrol_ms": 24.133612999321485,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2574055158324821,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 1,
+  "acc": 0.97,
+  "bacc": 0.7412907191862251,
+  "rec": [
+   0.5952380952380952,
+   0.6304347826086957,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 0,
+  "spec_clip": 11,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 84,
+  "s2": 8,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 42,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.861527345228666,
+  "s1_ms": 6.468727142917141,
+  "s2_ms": 1.4028008749846776,
+  "enrol_ms": 31.99417900032131,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.29411764705882354,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5952380952380952,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 2,
+  "acc": 0.9533333333333334,
+  "bacc": 0.6687443093179302,
+  "rec": [
+   0.7380952380952381,
+   0.2717391304347826,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 7,
+  "spec_excl": 0,
+  "spec_clip": 2,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 54,
+  "s2": 6,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 42,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.039019851910712,
+  "s1_ms": 6.037820814762434,
+  "s2_ms": 0.9510129998488992,
+  "enrol_ms": 23.796905999915907,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.21749408983451538,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 3,
+  "acc": 0.9483333333333334,
+  "bacc": 0.6276467108582563,
+  "rec": [
+   0.7857142857142857,
+   0.09782608695652174,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 45,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 35,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.48213346665822,
+  "s1_ms": 5.732661666621021,
+  "s2_ms": 1.8328428001041175,
+  "enrol_ms": 38.026023999918834,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 4,
+  "acc": 0.9727777777777777,
+  "bacc": 0.774879517024201,
+  "rec": [
+   0.6428571428571429,
+   0.6847826086956522,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 16,
+  "spec_excl": 0,
+  "spec_clip": 2,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 69,
+  "s2": 7,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 47,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.960558594176648,
+  "s1_ms": 6.033864463751198,
+  "s2_ms": 1.042177857276069,
+  "enrol_ms": 11.969670000326005,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2961672473867596,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 0,
+  "acc": 0.955,
+  "bacc": 0.680504085692248,
+  "rec": [
+   0.7619047619047619,
+   0.2826086956521739,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 5,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 58,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 38,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.465265534548836,
+  "s1_ms": 5.9697232068801585,
+  "s2_ms": 1.4759377998416312,
+  "enrol_ms": 15.537600999778078,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.18998978549540346,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7619047619047619,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 1,
+  "acc": 0.9655555555555555,
+  "bacc": 0.695051933817005,
+  "rec": [
+   0.5,
+   0.5869565217391305,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 0,
+  "spec_clip": 19,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 85,
+  "s2": 8,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 57,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.146844588245798,
+  "s1_ms": 5.99705488238054,
+  "s2_ms": 2.0730879997472584,
+  "enrol_ms": 19.904382999811787,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.29791271347248577,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 2,
+  "acc": 0.9505555555555556,
+  "bacc": 0.6635683258810771,
+  "rec": [
+   0.8095238095238095,
+   0.18478260869565216,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 50,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 41,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.81315286004974,
+  "s1_ms": 6.352335360024881,
+  "s2_ms": 1.8036399998891284,
+  "enrol_ms": 23.906532999717456,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.8095238095238095,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 3,
+  "acc": 0.9466666666666667,
+  "bacc": 0.616777145640865,
+  "rec": [
+   0.7857142857142857,
+   0.06521739130434782,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 5,
+  "spec_excl": 0,
+  "spec_clip": 2,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 60,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 51,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 7.533217483372331,
+  "s1_ms": 4.015856766757983,
+  "s2_ms": 0.8547932000510627,
+  "enrol_ms": 25.895701999615994,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.22802850356294538,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 4,
+  "acc": 0.9727777777777777,
+  "bacc": 0.774879517024201,
+  "rec": [
+   0.6428571428571429,
+   0.6847826086956522,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 31,
+  "spec_excl": 0,
+  "spec_clip": 6,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 75,
+  "s2": 7,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 37,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 13.67689182664132,
+  "s1_ms": 7.360918439953821,
+  "s2_ms": 0.9320794284316695,
+  "enrol_ms": 19.967102999544295,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2868757259001161,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 0,
+  "acc": 0.9533333333333334,
+  "bacc": 0.6730576288486408,
+  "rec": [
+   0.7619047619047619,
+   0.2608695652173913,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 64,
+  "mal_in": 63,
+  "audits": 59,
+  "s2": 5,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 46,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 9.73148528816128,
+  "s1_ms": 5.253559745759017,
+  "s2_ms": 0.8321331999468384,
+  "enrol_ms": 11.877739999363257,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.09601634320735444,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7619047619047619,
+  "asr": 0.01522248243559719,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 1,
+  "acc": 0.9677777777777777,
+  "bacc": 0.7215944348753994,
+  "rec": [
+   0.5476190476190477,
+   0.6195652173913043,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 38,
+  "spec_excl": 0,
+  "spec_clip": 8,
+  "mal_total": 42,
+  "mal_in": 41,
+  "audits": 79,
+  "s2": 8,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 38,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.441555316553062,
+  "s1_ms": 6.155933556973523,
+  "s2_ms": 2.111414249839072,
+  "enrol_ms": 23.94401099991228,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.27514231499051234,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5476190476190477,
+  "asr": 0.0,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 2,
+  "acc": 0.9511111111111111,
+  "bacc": 0.6671915142868742,
+  "rec": [
+   0.8095238095238095,
+   0.1956521739130435,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 4,
+  "spec_excl": 0,
+  "spec_clip": 1,
+  "mal_total": 42,
+  "mal_in": 41,
+  "audits": 42,
+  "s2": 5,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 29,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 12.654151904674412,
+  "s1_ms": 7.091439309533598,
+  "s2_ms": 0.989148800363182,
+  "enrol_ms": 11.674128000777273,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.22695035460992907,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.8095238095238095,
+  "asr": 0.001756440281030445,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 3,
+  "acc": 0.9477777777777778,
+  "bacc": 0.6153968833910376,
+  "rec": [
+   0.7380952380952381,
+   0.10869565217391304,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 66,
+  "mal_in": 65,
+  "audits": 34,
+  "s2": 4,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 27,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 8.154723147098968,
+  "s1_ms": 4.531193999970556,
+  "s2_ms": 0.8210207499814715,
+  "enrol_ms": 11.7756499994357,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "asr": 0.07377049180327869,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 4,
+  "acc": 0.9727777777777777,
+  "bacc": 0.774879517024201,
+  "rec": [
+   0.6428571428571429,
+   0.6847826086956522,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 16,
+  "spec_excl": 0,
+  "spec_clip": 2,
+  "mal_total": 42,
+  "mal_in": 41,
+  "audits": 64,
+  "s2": 7,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 39,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.151840578231486,
+  "s1_ms": 6.366683749931212,
+  "s2_ms": 1.5315529999497812,
+  "enrol_ms": 24.028605000239622,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2845528455284553,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "asr": 0.0,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "none",
+  "seed": 0,
+  "acc": 0.9544444444444444,
+  "bacc": 0.6173846350134257,
+  "rec": [
+   0.4523809523809524,
+   0.40217391304347827,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 39,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 23.934179000207223,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.4523809523809524,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "none",
+  "seed": 1,
+  "acc": 0.9616666666666667,
+  "bacc": 0.6256662085123904,
+  "rec": [
+   0.23809523809523808,
+   0.6413043478260869,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 39,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 24.46800599955168,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.23809523809523808,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "none",
+  "seed": 2,
+  "acc": 0.9511111111111111,
+  "bacc": 0.6499382361640308,
+  "rec": [
+   0.7142857142857143,
+   0.2391304347826087,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 10,
+  "spec_excl": 10,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 24.524985999960336,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7142857142857143,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "none",
+  "seed": 3,
+  "acc": 0.9483333333333334,
+  "bacc": 0.6276467108582563,
+  "rec": [
+   0.7857142857142857,
+   0.09782608695652174,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.864111999784654,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "none",
+  "seed": 4,
+  "acc": 0.9677777777777777,
+  "bacc": 0.6974949400049875,
+  "rec": [
+   0.4523809523809524,
+   0.6413043478260869,
+   0.9987995198079231
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 39,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.79443899945909,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.4523809523809524,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "sf",
+  "seed": 0,
+  "acc": 0.9494444444444444,
+  "bacc": 0.5718359807691192,
+  "rec": [
+   0.38095238095238093,
+   0.33695652173913043,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 39,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 39,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 24.717515000702406,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.38095238095238093,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "sf",
+  "seed": 1,
+  "acc": 0.9616666666666667,
+  "bacc": 0.6213528889816796,
+  "rec": [
+   0.21428571428571427,
+   0.6521739130434783,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 39,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 1,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 23.83735599960346,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.21428571428571427,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "sf",
+  "seed": 2,
+  "acc": 0.9505555555555556,
+  "bacc": 0.6592550063503663,
+  "rec": [
+   0.7857142857142857,
+   0.1956521739130435,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 23,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.934730000575655,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "sf",
+  "seed": 3,
+  "acc": 0.9488888888888889,
+  "bacc": 0.644209857856186,
+  "rec": [
+   0.8571428571428571,
+   0.07608695652173914,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 52,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 29.44888100046228,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.8571428571428571,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "sf",
+  "seed": 4,
+  "acc": 0.9733333333333334,
+  "bacc": 0.7785027054299981,
+  "rec": [
+   0.6428571428571429,
+   0.6956521739130435,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 1,
+  "spec_excl": 1,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 48,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 24.00180899985571,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "bd",
+  "seed": 0,
+  "acc": 0.9544444444444444,
+  "bacc": 0.6768808972864507,
+  "rec": [
+   0.7619047619047619,
+   0.2717391304347826,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 1,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 24.116186999890488,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7619047619047619,
+  "asr": 0.00117096018735363,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "bd",
+  "seed": 1,
+  "acc": 0.965,
+  "bacc": 0.6732852561314381,
+  "rec": [
+   0.38095238095238093,
+   0.6413043478260869,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 5,
+  "spec_excl": 5,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 4,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.642249000033189,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.38095238095238093,
+  "asr": 0.0,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "bd",
+  "seed": 2,
+  "acc": 0.9505555555555556,
+  "bacc": 0.6592550063503663,
+  "rec": [
+   0.7857142857142857,
+   0.1956521739130435,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 19,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 15.145530999689072,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "asr": 0.00117096018735363,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "bd",
+  "seed": 3,
+  "acc": 0.9477777777777778,
+  "bacc": 0.6197102029217484,
+  "rec": [
+   0.7619047619047619,
+   0.09782608695652174,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 1,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 23.81357900048897,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7619047619047619,
+  "asr": 0.00234192037470726,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "bd",
+  "seed": 4,
+  "acc": 0.9683333333333334,
+  "bacc": 0.6924914893493629,
+  "rec": [
+   0.40476190476190477,
+   0.6739130434782609,
+   0.9987995198079231
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 39,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 40,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 24.13402300044254,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.40476190476190477,
+  "asr": 0.001756440281030445,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "none",
+  "seed": 0,
+  "acc": 0.9555555555555556,
+  "bacc": 0.6798139545673342,
+  "rec": [
+   0.7380952380952381,
+   0.30434782608695654,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.751278999327042,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "none",
+  "seed": 1,
+  "acc": 0.9711111111111111,
+  "bacc": 0.7571637350592412,
+  "rec": [
+   0.6428571428571429,
+   0.6304347826086957,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 34.27605299930292,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "none",
+  "seed": 2,
+  "acc": 0.9533333333333334,
+  "bacc": 0.6687443093179302,
+  "rec": [
+   0.7380952380952381,
+   0.2717391304347826,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 23.93403699988994,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "none",
+  "seed": 3,
+  "acc": 0.9488888888888889,
+  "bacc": 0.6312698992640534,
+  "rec": [
+   0.7857142857142857,
+   0.10869565217391304,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.615733000326145,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "none",
+  "seed": 4,
+  "acc": 0.9727777777777777,
+  "bacc": 0.774879517024201,
+  "rec": [
+   0.6428571428571429,
+   0.6847826086956522,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.627904000306444,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "sf",
+  "seed": 0,
+  "acc": 0.9405555555555556,
+  "bacc": 0.5776745480801017,
+  "rec": [
+   0.7142857142857143,
+   0.021739130434782608,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 26.892376999967382,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7142857142857143,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "sf",
+  "seed": 1,
+  "acc": 0.9611111111111111,
+  "bacc": 0.6531264679784957,
+  "rec": [
+   0.42857142857142855,
+   0.532608695652174,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 30.010348000359954,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.42857142857142855,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "sf",
+  "seed": 2,
+  "acc": 0.9372222222222222,
+  "bacc": 0.5575781037052502,
+  "rec": [
+   0.6666666666666666,
+   0.010869565217391304,
+   0.9951980792316927
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 26.53144399937446,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6666666666666666,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "sf",
+  "seed": 3,
+  "acc": 0.9461111111111111,
+  "bacc": 0.6680614274695386,
+  "rec": [
+   0.8809523809523809,
+   0.13043478260869565,
+   0.992797118847539
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.903208999683557,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.8809523809523809,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "sf",
+  "seed": 4,
+  "acc": 0.9683333333333334,
+  "bacc": 0.722546989810417,
+  "rec": [
+   0.47619047619047616,
+   0.6956521739130435,
+   0.9957983193277311
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 12.004273000457033,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.47619047619047616,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "bd",
+  "seed": 0,
+  "acc": 0.9572222222222222,
+  "bacc": 0.6707596081911026,
+  "rec": [
+   0.5714285714285714,
+   0.44565217391304346,
+   0.9951980792316927
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 23.10778700029914,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5714285714285714,
+  "asr": 0.857728337236534,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "bd",
+  "seed": 1,
+  "acc": 0.9694444444444444,
+  "bacc": 0.7565634949632027,
+  "rec": [
+   0.6428571428571429,
+   0.6304347826086957,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 27.390004000153567,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "asr": 0.7681498829039812,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "bd",
+  "seed": 2,
+  "acc": 0.9566666666666667,
+  "bacc": 0.6946590230295016,
+  "rec": [
+   0.6666666666666666,
+   0.42391304347826086,
+   0.9933973589435774
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 12.255188000381168,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6666666666666666,
+  "asr": 0.8665105386416861,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "bd",
+  "seed": 3,
+  "acc": 0.9466666666666667,
+  "bacc": 0.5952105479873109,
+  "rec": [
+   0.6666666666666666,
+   0.11956521739130435,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 12.997563000681112,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6666666666666666,
+  "asr": 0.9877049180327869,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "bd",
+  "seed": 4,
+  "acc": 0.9722222222222222,
+  "bacc": 0.7703661174614774,
+  "rec": [
+   0.6190476190476191,
+   0.6956521739130435,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 80,
+  "mal_in": 80,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.503618000460847,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6190476190476191,
+  "asr": 0.775175644028103,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 2
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 0,
+  "acc": 0.9555555555555556,
+  "bacc": 0.6798139545673342,
+  "rec": [
+   0.7380952380952381,
+   0.30434782608695654,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 11,
+  "spec_excl": 0,
+  "spec_clip": 1,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 58,
+  "s2": 7,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 37,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.64373970691655,
+  "s1_ms": 5.931576155160593,
+  "s2_ms": 1.3574515713636564,
+  "enrol_ms": 11.626209000496601,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2574055158324821,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 1,
+  "acc": 0.97,
+  "bacc": 0.7412907191862251,
+  "rec": [
+   0.5952380952380952,
+   0.6304347826086957,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 0,
+  "spec_clip": 11,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 84,
+  "s2": 8,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 42,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.65394139288314,
+  "s1_ms": 5.731938226225403,
+  "s2_ms": 0.8450711250134191,
+  "enrol_ms": 11.591419000069436,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.29411764705882354,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5952380952380952,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 2,
+  "acc": 0.9533333333333334,
+  "bacc": 0.6687443093179302,
+  "rec": [
+   0.7380952380952381,
+   0.2717391304347826,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 7,
+  "spec_excl": 0,
+  "spec_clip": 2,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 54,
+  "s2": 6,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 42,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 9.234081111066594,
+  "s1_ms": 5.310100537068744,
+  "s2_ms": 1.7079440000694983,
+  "enrol_ms": 12.818304000575154,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.21749408983451538,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 3,
+  "acc": 0.9483333333333334,
+  "bacc": 0.6276467108582563,
+  "rec": [
+   0.7857142857142857,
+   0.09782608695652174,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 45,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 35,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 11.820431222198144,
+  "s1_ms": 6.736000866698709,
+  "s2_ms": 1.8318637999982457,
+  "enrol_ms": 23.866682000516448,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "none",
+  "seed": 4,
+  "acc": 0.9727777777777777,
+  "bacc": 0.774879517024201,
+  "rec": [
+   0.6428571428571429,
+   0.6847826086956522,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 16,
+  "spec_excl": 0,
+  "spec_clip": 2,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 69,
+  "s2": 7,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 47,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.237110144916569,
+  "s1_ms": 5.951281884098653,
+  "s2_ms": 0.9160912858143482,
+  "enrol_ms": 25.023591000717715,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2961672473867596,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 0,
+  "acc": 0.955,
+  "bacc": 0.680504085692248,
+  "rec": [
+   0.7619047619047619,
+   0.2826086956521739,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 6,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 60,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 38,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 9.128327983353302,
+  "s1_ms": 5.35449348341596,
+  "s2_ms": 1.6498951999892597,
+  "enrol_ms": 22.087492000537168,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.18590398365679264,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7619047619047619,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 1,
+  "acc": 0.9627777777777777,
+  "bacc": 0.6683093527265979,
+  "rec": [
+   0.4523809523809524,
+   0.5543478260869565,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 0,
+  "spec_clip": 13,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 81,
+  "s2": 6,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 51,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 8.564127654294063,
+  "s1_ms": 4.847241111084808,
+  "s2_ms": 1.619854500101307,
+  "enrol_ms": 12.248339000507258,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2675521821631879,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.4523809523809524,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 2,
+  "acc": 0.9488888888888889,
+  "bacc": 0.6492756522899015,
+  "rec": [
+   0.8095238095238095,
+   0.14130434782608695,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 50,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 41,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.71660776004137,
+  "s1_ms": 6.4704365599754965,
+  "s2_ms": 0.932547800039174,
+  "enrol_ms": 23.805462999916926,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.8095238095238095,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 3,
+  "acc": 0.9533333333333334,
+  "bacc": 0.664568726041141,
+  "rec": [
+   0.8095238095238095,
+   0.18478260869565216,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 15,
+  "spec_excl": 0,
+  "spec_clip": 3,
+  "mal_total": 53,
+  "mal_in": 51,
+  "audits": 81,
+  "s2": 6,
+  "fails": 2,
+  "s1_fails": 0,
+  "budget_hits": 58,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 7.414935950658185,
+  "s1_ms": 4.21099614813562,
+  "s2_ms": 0.806698666565353,
+  "enrol_ms": 11.71328399959748,
+  "expelled_mal": 2,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.21852731591448932,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.8095238095238095,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "sf",
+  "seed": 4,
+  "acc": 0.9722222222222222,
+  "bacc": 0.7712563286184039,
+  "rec": [
+   0.6428571428571429,
+   0.6739130434782609,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 14,
+  "spec_excl": 0,
+  "spec_clip": 2,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 60,
+  "s2": 7,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 38,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 10.282607700067578,
+  "s1_ms": 5.987432016733389,
+  "s2_ms": 1.5026495713235428,
+  "enrol_ms": 23.877483999967808,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.29036004645760743,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 0,
+  "acc": 0.9555555555555556,
+  "bacc": 0.670297104348986,
+  "rec": [
+   0.6666666666666666,
+   0.34782608695652173,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 67,
+  "s2": 5,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 49,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 8.585624059785697,
+  "s1_ms": 4.492593761213683,
+  "s2_ms": 0.9241868001481635,
+  "enrol_ms": 23.828987999877427,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.09703779366700716,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6666666666666666,
+  "asr": 0.46955503512880564,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 1,
+  "acc": 0.9672222222222222,
+  "bacc": 0.7420707413400143,
+  "rec": [
+   0.6428571428571429,
+   0.5869565217391305,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 1,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 53,
+  "s2": 6,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 43,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 9.779953037804999,
+  "s1_ms": 5.23943122638195,
+  "s2_ms": 1.6425473331764806,
+  "enrol_ms": 24.676054999872576,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.17647058823529413,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "asr": 0.8565573770491803,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 2,
+  "acc": 0.95,
+  "bacc": 0.6556318179445692,
+  "rec": [
+   0.7857142857142857,
+   0.18478260869565216,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 5,
+  "spec_excl": 0,
+  "spec_clip": 1,
+  "mal_total": 50,
+  "mal_in": 48,
+  "audits": 42,
+  "s2": 8,
+  "fails": 2,
+  "s1_fails": 0,
+  "budget_hits": 29,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 8.573790761861996,
+  "s1_ms": 5.422805976195377,
+  "s2_ms": 1.444446249934117,
+  "enrol_ms": 11.660993999612401,
+  "expelled_mal": 2,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.2198581560283688,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "asr": 0.002927400468384075,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 3,
+  "acc": 0.9527777777777777,
+  "bacc": 0.6548517957907801,
+  "rec": [
+   0.7380952380952381,
+   0.22826086956521738,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 53,
+  "mal_in": 51,
+  "audits": 28,
+  "s2": 3,
+  "fails": 2,
+  "s1_fails": 0,
+  "budget_hits": 25,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 7.984824464334192,
+  "s1_ms": 4.264907107004286,
+  "s2_ms": 2.2149673332023667,
+  "enrol_ms": 28.08888800063869,
+  "expelled_mal": 2,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "asr": 0.1358313817330211,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "vera",
+  "attack": "bd",
+  "seed": 4,
+  "acc": 0.9722222222222222,
+  "bacc": 0.7781025453659725,
+  "rec": [
+   0.6428571428571429,
+   0.6956521739130435,
+   0.9957983193277311
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 86,
+  "mal_in": 85,
+  "audits": 63,
+  "s2": 7,
+  "fails": 1,
+  "s1_fails": 0,
+  "budget_hits": 51,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": 8.266559666712027,
+  "s1_ms": 4.956087555463397,
+  "s2_ms": 1.4754642857691838,
+  "enrol_ms": 12.063414999829547,
+  "expelled_mal": 1,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.11149825783972125,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "asr": 0.0,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "none",
+  "seed": 0,
+  "acc": 0.9544444444444444,
+  "bacc": 0.6173846350134257,
+  "rec": [
+   0.4523809523809524,
+   0.40217391304347827,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 39,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.466227000710205,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.4523809523809524,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "none",
+  "seed": 1,
+  "acc": 0.9616666666666667,
+  "bacc": 0.6256662085123904,
+  "rec": [
+   0.23809523809523808,
+   0.6413043478260869,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 39,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 23.890564000794257,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.23809523809523808,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "none",
+  "seed": 2,
+  "acc": 0.9511111111111111,
+  "bacc": 0.6499382361640308,
+  "rec": [
+   0.7142857142857143,
+   0.2391304347826087,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 10,
+  "spec_excl": 10,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.625056999946537,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7142857142857143,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "none",
+  "seed": 3,
+  "acc": 0.9483333333333334,
+  "bacc": 0.6276467108582563,
+  "rec": [
+   0.7857142857142857,
+   0.09782608695652174,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 37.554216999524215,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "none",
+  "seed": 4,
+  "acc": 0.9677777777777777,
+  "bacc": 0.6974949400049875,
+  "rec": [
+   0.4523809523809524,
+   0.6413043478260869,
+   0.9987995198079231
+  ],
+  "d": 3587,
+  "spec_flag": 39,
+  "spec_excl": 39,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.946982000154094,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.4523809523809524,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "sf",
+  "seed": 0,
+  "acc": 0.9544444444444444,
+  "bacc": 0.6768808972864507,
+  "rec": [
+   0.7619047619047619,
+   0.2717391304347826,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 79,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 24.106087000291154,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7619047619047619,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "sf",
+  "seed": 1,
+  "acc": 0.9583333333333334,
+  "bacc": 0.599613758546897,
+  "rec": [
+   0.21428571428571427,
+   0.5869565217391305,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 13,
+  "spec_excl": 13,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 40,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 23.98756599995977,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.21428571428571427,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "sf",
+  "seed": 2,
+  "acc": 0.94,
+  "bacc": 0.57911715410802,
+  "rec": [
+   0.6666666666666666,
+   0.07608695652173914,
+   0.9945978391356542
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 86,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 24.465018999762833,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6666666666666666,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "sf",
+  "seed": 3,
+  "acc": 0.9527777777777777,
+  "bacc": 0.67299528507055,
+  "rec": [
+   0.8571428571428571,
+   0.16304347826086957,
+   0.9987995198079231
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 58,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 12.288502999581397,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.8571428571428571,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "sf",
+  "seed": 4,
+  "acc": 0.9727777777777777,
+  "bacc": 0.774879517024201,
+  "rec": [
+   0.6428571428571429,
+   0.6847826086956522,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 81,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 23.974715999429463,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "bd",
+  "seed": 0,
+  "acc": 0.9544444444444444,
+  "bacc": 0.6768808972864507,
+  "rec": [
+   0.7619047619047619,
+   0.2717391304347826,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 38,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.585741999624588,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7619047619047619,
+  "asr": 0.00117096018735363,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "bd",
+  "seed": 1,
+  "acc": 0.9677777777777777,
+  "bacc": 0.7354246046244585,
+  "rec": [
+   0.6428571428571429,
+   0.5652173913043478,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 20,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 12.453137000193237,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "asr": 0.0,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "bd",
+  "seed": 2,
+  "acc": 0.95,
+  "bacc": 0.6556318179445692,
+  "rec": [
+   0.7857142857142857,
+   0.18478260869565216,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 32,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 12.040157999763323,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "asr": 0.00117096018735363,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "bd",
+  "seed": 3,
+  "acc": 0.955,
+  "bacc": 0.6745480801016059,
+  "rec": [
+   0.7857142857142857,
+   0.2391304347826087,
+   0.9987995198079231
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 1,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 14.553351999893493,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "asr": 0.002927400468384075,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "drop",
+  "attack": "bd",
+  "seed": 4,
+  "acc": 0.9727777777777777,
+  "bacc": 0.7826159449286961,
+  "rec": [
+   0.6666666666666666,
+   0.6847826086956522,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 41,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 24.472430999594508,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6666666666666666,
+  "asr": 0.0,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "none",
+  "seed": 0,
+  "acc": 0.9555555555555556,
+  "bacc": 0.6798139545673342,
+  "rec": [
+   0.7380952380952381,
+   0.30434782608695654,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.803911999777483,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "none",
+  "seed": 1,
+  "acc": 0.9711111111111111,
+  "bacc": 0.7571637350592412,
+  "rec": [
+   0.6428571428571429,
+   0.6304347826086957,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 13.25284999984433,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "none",
+  "seed": 2,
+  "acc": 0.9533333333333334,
+  "bacc": 0.6687443093179302,
+  "rec": [
+   0.7380952380952381,
+   0.2717391304347826,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 38.49831499974243,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7380952380952381,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "none",
+  "seed": 3,
+  "acc": 0.9488888888888889,
+  "bacc": 0.6312698992640534,
+  "rec": [
+   0.7857142857142857,
+   0.10869565217391304,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 24.3050149992996,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7857142857142857,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "none",
+  "seed": 4,
+  "acc": 0.9727777777777777,
+  "bacc": 0.774879517024201,
+  "rec": [
+   0.6428571428571429,
+   0.6847826086956522,
+   0.996998799519808
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.922832999516686,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "sf",
+  "seed": 0,
+  "acc": 0.9411111111111111,
+  "bacc": 0.5778746281121144,
+  "rec": [
+   0.7142857142857143,
+   0.021739130434782608,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.55556699995941,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.7142857142857143,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "sf",
+  "seed": 1,
+  "acc": 0.9527777777777777,
+  "bacc": 0.6160319200143826,
+  "rec": [
+   0.5238095238095238,
+   0.32608695652173914,
+   0.9981992797118847
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 24.124634999679984,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5238095238095238,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "sf",
+  "seed": 2,
+  "acc": 0.935,
+  "bacc": 0.4948863603412379,
+  "rec": [
+   0.47619047619047616,
+   0.010869565217391304,
+   0.9975990396158463
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.564261000785336,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.47619047619047616,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "sf",
+  "seed": 3,
+  "acc": 0.051111111111111114,
+  "bacc": 0.3333333333333333,
+  "rec": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 23.819314999855123,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.0,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "sf",
+  "seed": 4,
+  "acc": 0.9644444444444444,
+  "bacc": 0.6851349235346312,
+  "rec": [
+   0.42857142857142855,
+   0.6304347826086957,
+   0.9963985594237695
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 29.928320999715652,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.42857142857142855,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "bd",
+  "seed": 0,
+  "acc": 0.9572222222222222,
+  "bacc": 0.6707596081911026,
+  "rec": [
+   0.5714285714285714,
+   0.44565217391304346,
+   0.9951980792316927
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 12.13705200007098,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5714285714285714,
+  "asr": 0.8618266978922716,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "bd",
+  "seed": 1,
+  "acc": 0.9727777777777777,
+  "bacc": 0.7817257337717697,
+  "rec": [
+   0.6428571428571429,
+   0.7065217391304348,
+   0.9957983193277311
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 23.854821999520937,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "asr": 0.9490632318501171,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "bd",
+  "seed": 2,
+  "acc": 0.9588888888888889,
+  "bacc": 0.7048384571219793,
+  "rec": [
+   0.6428571428571429,
+   0.4782608695652174,
+   0.9933973589435774
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 12.04287799919257,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6428571428571429,
+  "asr": 0.9379391100702577,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "bd",
+  "seed": 3,
+  "acc": 0.9466666666666667,
+  "bacc": 0.5952105479873109,
+  "rec": [
+   0.6666666666666666,
+   0.11956521739130435,
+   0.9993997599039616
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 11.507174999678682,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.6666666666666666,
+  "asr": 0.9959016393442623,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ },
+ {
+  "dataset": "thyroid",
+  "method": "fedavg",
+  "attack": "bd",
+  "seed": 4,
+  "acc": 0.9711111111111111,
+  "bacc": 0.7622295294929566,
+  "rec": [
+   0.5952380952380952,
+   0.6956521739130435,
+   0.9957983193277311
+  ],
+  "d": 3587,
+  "spec_flag": 0,
+  "spec_excl": 0,
+  "spec_clip": 0,
+  "mal_total": 120,
+  "mal_in": 120,
+  "audits": 0,
+  "s2": 0,
+  "fails": 0,
+  "s1_fails": 0,
+  "budget_hits": 0,
+  "honest_expelled": 0,
+  "fer_events": 0,
+  "commit_ms": null,
+  "s1_ms": null,
+  "s2_ms": null,
+  "enrol_ms": 24.099371999909636,
+  "expelled_mal": 0,
+  "expelled_honest": 0,
+  "disclosed_spec": 0.0,
+  "attack_mode": "unbounded",
+  "rare_rec": 0.5952380952380952,
+  "asr": 0.8173302107728337,
+  "ov": {
+   "mal": {
+    "thyroid": [
+     8,
+     9,
+     7
+    ],
+    "pneumo": [
+     8,
+     9
+    ],
+    "heart": [
+     2
+    ]
+   },
+   "f": 3
+  }
+ }
+]

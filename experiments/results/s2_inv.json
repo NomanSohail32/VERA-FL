@@ -1,0 +1,170 @@
+[
+ {
+  "model": "MLP-thyroid",
+  "B": 1,
+  "L": 1,
+  "trial": 0,
+  "loss": 0.0,
+  "median_rel_err": 0.0001948912686202675,
+  "frac_lt_0_25": 1.0
+ },
+ {
+  "model": "MLP-thyroid",
+  "B": 1,
+  "L": 1,
+  "trial": 1,
+  "loss": 1.9073486328125e-06,
+  "median_rel_err": 0.009303191676735878,
+  "frac_lt_0_25": 1.0
+ },
+ {
+  "model": "MLP-thyroid",
+  "B": 1,
+  "L": 1,
+  "trial": 2,
+  "loss": 0.0,
+  "median_rel_err": 1.6376674466300756e-05,
+  "frac_lt_0_25": 1.0
+ },
+ {
+  "model": "MLP-thyroid",
+  "B": 8,
+  "L": 1,
+  "trial": 0,
+  "loss": 0.002179265022277832,
+  "median_rel_err": 0.617997407913208,
+  "frac_lt_0_25": 0.5
+ },
+ {
+  "model": "MLP-thyroid",
+  "B": 8,
+  "L": 1,
+  "trial": 1,
+  "loss": 0.010647058486938477,
+  "median_rel_err": 0.6228498220443726,
+  "frac_lt_0_25": 0.125
+ },
+ {
+  "model": "MLP-thyroid",
+  "B": 8,
+  "L": 1,
+  "trial": 2,
+  "loss": 0.0017442703247070312,
+  "median_rel_err": 0.2387949824333191,
+  "frac_lt_0_25": 0.625
+ },
+ {
+  "model": "MLP-thyroid",
+  "B": 32,
+  "L": 1,
+  "trial": 0,
+  "loss": 0.012351453304290771,
+  "median_rel_err": 1.0969939231872559,
+  "frac_lt_0_25": 0.0
+ },
+ {
+  "model": "MLP-thyroid",
+  "B": 32,
+  "L": 1,
+  "trial": 1,
+  "loss": 0.0027184486389160156,
+  "median_rel_err": 0.8282661437988281,
+  "frac_lt_0_25": 0.0625
+ },
+ {
+  "model": "MLP-thyroid",
+  "B": 32,
+  "L": 1,
+  "trial": 2,
+  "loss": 0.0026268959045410156,
+  "median_rel_err": 0.8836134672164917,
+  "frac_lt_0_25": 0.0
+ },
+ {
+  "model": "MLP-thyroid",
+  "B": 8,
+  "L": 5,
+  "trial": 0,
+  "loss": 0.004006028175354004,
+  "median_rel_err": 0.984554648399353,
+  "frac_lt_0_25": 0.0
+ },
+ {
+  "model": "MLP-thyroid",
+  "B": 8,
+  "L": 5,
+  "trial": 1,
+  "loss": 0.0031831860542297363,
+  "median_rel_err": 0.863994300365448,
+  "frac_lt_0_25": 0.05
+ },
+ {
+  "model": "MLP-thyroid",
+  "B": 8,
+  "L": 5,
+  "trial": 2,
+  "loss": 0.0022698044776916504,
+  "median_rel_err": 0.7708807587623596,
+  "frac_lt_0_25": 0.025
+ },
+ {
+  "model": "CNN-pneumo",
+  "B": 1,
+  "L": 1,
+  "trial": 0,
+  "loss": 0.01754760555922985,
+  "median_rel_err": 0.908256471157074,
+  "median_psnr": 14.330293655395508,
+  "frac_psnr_gt_20": 0.0
+ },
+ {
+  "model": "CNN-pneumo",
+  "B": 1,
+  "L": 1,
+  "trial": 1,
+  "loss": 0.007302804850041866,
+  "median_rel_err": 0.6271066069602966,
+  "median_psnr": 11.05564022064209,
+  "frac_psnr_gt_20": 0.0
+ },
+ {
+  "model": "CNN-pneumo",
+  "B": 8,
+  "L": 1,
+  "trial": 0,
+  "loss": 0.013636807911098003,
+  "median_rel_err": 1.3097909688949585,
+  "median_psnr": 15.814806461334229,
+  "frac_psnr_gt_20": 0.0
+ },
+ {
+  "model": "CNN-pneumo",
+  "B": 8,
+  "L": 1,
+  "trial": 1,
+  "loss": 0.012609795667231083,
+  "median_rel_err": 1.3548011779785156,
+  "median_psnr": 14.977965831756592,
+  "frac_psnr_gt_20": 0.0
+ },
+ {
+  "model": "CNN-pneumo",
+  "B": 32,
+  "L": 1,
+  "trial": 0,
+  "loss": 0.019907837733626366,
+  "median_rel_err": 1.1295416355133057,
+  "median_psnr": 18.506966590881348,
+  "frac_psnr_gt_20": 0.15625
+ },
+ {
+  "model": "CNN-pneumo",
+  "B": 32,
+  "L": 1,
+  "trial": 1,
+  "loss": 0.048845451325178146,
+  "median_rel_err": 1.1338670253753662,
+  "median_psnr": 18.1451358795166,
+  "frac_psnr_gt_20": 0.09375
+ }
+]

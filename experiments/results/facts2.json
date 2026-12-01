@@ -1,0 +1,1101 @@
+{
+ "pneumo|bacc|none": {
+  "fedavg": 0.756,
+  "normbound": 0.756,
+  "mkrum": 0.696,
+  "median": 0.709,
+  "rfa": 0.75,
+  "bucket": 0.729,
+  "flame": 0.699,
+  "fltrust": 0.779,
+  "drop": 0.685,
+  "pol": 0.748,
+  "vera": 0.755
+ },
+ "pneumo|bacc|lf": {
+  "fedavg": 0.812,
+  "normbound": 0.813,
+  "mkrum": 0.719,
+  "median": 0.732,
+  "rfa": 0.801,
+  "bucket": 0.769,
+  "flame": 0.734,
+  "fltrust": 0.79,
+  "drop": 0.687,
+  "pol": 0.788,
+  "vera": 0.767
+ },
+ "pneumo|bacc|sf": {
+  "fedavg": 0.721,
+  "normbound": 0.723,
+  "mkrum": 0.723,
+  "median": 0.724,
+  "rfa": 0.803,
+  "bucket": 0.739,
+  "flame": 0.699,
+  "fltrust": 0.791,
+  "drop": 0.69,
+  "pol": 0.768,
+  "vera": 0.766
+ },
+ "pneumo|bacc|minmax": {
+  "fedavg": 0.769,
+  "normbound": 0.766,
+  "mkrum": 0.691,
+  "median": 0.728,
+  "rfa": 0.767,
+  "bucket": 0.748,
+  "flame": 0.714,
+  "fltrust": 0.792,
+  "drop": 0.712,
+  "pol": 0.761,
+  "vera": 0.766
+ },
+ "pneumo|bacc|bd": {
+  "fedavg": 0.751,
+  "normbound": 0.747,
+  "mkrum": 0.744,
+  "median": 0.726,
+  "rfa": 0.775,
+  "bucket": 0.743,
+  "flame": 0.715,
+  "fltrust": 0.77,
+  "drop": 0.716,
+  "pol": 0.756,
+  "vera": 0.771
+ },
+ "pneumo|rare_rec|none": {
+  "fedavg": 0.525,
+  "normbound": 0.525,
+  "mkrum": 0.397,
+  "median": 0.426,
+  "rfa": 0.511,
+  "bucket": 0.465,
+  "flame": 0.404,
+  "fltrust": 0.579,
+  "drop": 0.372,
+  "pol": 0.505,
+  "vera": 0.521
+ },
+ "pneumo|rare_rec|lf": {
+  "fedavg": 0.672,
+  "normbound": 0.673,
+  "mkrum": 0.446,
+  "median": 0.474,
+  "rfa": 0.628,
+  "bucket": 0.555,
+  "flame": 0.484,
+  "fltrust": 0.607,
+  "drop": 0.377,
+  "pol": 0.597,
+  "vera": 0.549
+ },
+ "pneumo|rare_rec|sf": {
+  "fedavg": 0.755,
+  "normbound": 0.751,
+  "mkrum": 0.455,
+  "median": 0.458,
+  "rfa": 0.636,
+  "bucket": 0.497,
+  "flame": 0.406,
+  "fltrust": 0.614,
+  "drop": 0.383,
+  "pol": 0.551,
+  "vera": 0.544
+ },
+ "pneumo|rare_rec|minmax": {
+  "fedavg": 0.55,
+  "normbound": 0.544,
+  "mkrum": 0.386,
+  "median": 0.466,
+  "rfa": 0.547,
+  "bucket": 0.509,
+  "flame": 0.434,
+  "fltrust": 0.611,
+  "drop": 0.432,
+  "pol": 0.532,
+  "vera": 0.544
+ },
+ "pneumo|rare_rec|bd": {
+  "fedavg": 0.515,
+  "normbound": 0.507,
+  "mkrum": 0.498,
+  "median": 0.462,
+  "rfa": 0.568,
+  "bucket": 0.498,
+  "flame": 0.44,
+  "fltrust": 0.562,
+  "drop": 0.437,
+  "pol": 0.526,
+  "vera": 0.559
+ },
+ "pneumo|asr|bd": {
+  "fedavg": 0.773,
+  "normbound": 0.769,
+  "mkrum": 0.019,
+  "median": 0.018,
+  "rfa": 0.188,
+  "bucket": 0.068,
+  "flame": 0.032,
+  "fltrust": 0.031,
+  "drop": 0.009,
+  "pol": 0.212,
+  "vera": 0.071
+ },
+ "thyroid|bacc|none": {
+  "fedavg": 0.705,
+  "normbound": 0.705,
+  "mkrum": 0.6,
+  "median": 0.64,
+  "rfa": 0.618,
+  "bucket": 0.671,
+  "flame": 0.655,
+  "fltrust": 0.611,
+  "drop": 0.627,
+  "pol": 0.693,
+  "vera": 0.701
+ },
+ "thyroid|bacc|lf": {
+  "fedavg": 0.675,
+  "normbound": 0.675,
+  "mkrum": 0.651,
+  "median": 0.669,
+  "rfa": 0.631,
+  "bucket": 0.691,
+  "flame": 0.675,
+  "fltrust": 0.615,
+  "drop": 0.663,
+  "pol": 0.66,
+  "vera": 0.685
+ },
+ "thyroid|bacc|sf": {
+  "fedavg": 0.549,
+  "normbound": 0.549,
+  "mkrum": 0.639,
+  "median": 0.591,
+  "rfa": 0.533,
+  "bucket": 0.588,
+  "flame": 0.628,
+  "fltrust": 0.616,
+  "drop": 0.649,
+  "pol": 0.658,
+  "vera": 0.669
+ },
+ "thyroid|bacc|minmax": {
+  "fedavg": 0.702,
+  "normbound": 0.703,
+  "mkrum": 0.564,
+  "median": 0.646,
+  "rfa": 0.596,
+  "bucket": 0.693,
+  "flame": 0.681,
+  "fltrust": 0.619,
+  "drop": 0.651,
+  "pol": 0.694,
+  "vera": 0.703
+ },
+ "thyroid|bacc|lie": {
+  "fedavg": 0.701,
+  "normbound": 0.701,
+  "mkrum": 0.645,
+  "median": 0.685,
+  "rfa": 0.663,
+  "bucket": 0.687,
+  "flame": 0.692,
+  "fltrust": 0.627,
+  "drop": 0.656,
+  "pol": 0.693,
+  "vera": 0.698
+ },
+ "thyroid|bacc|bd": {
+  "fedavg": 0.709,
+  "normbound": 0.71,
+  "mkrum": 0.651,
+  "median": 0.65,
+  "rfa": 0.616,
+  "bucket": 0.689,
+  "flame": 0.659,
+  "fltrust": 0.597,
+  "drop": 0.651,
+  "pol": 0.675,
+  "vera": 0.685
+ },
+ "thyroid|rare_rec|none": {
+  "fedavg": 0.712,
+  "normbound": 0.712,
+  "mkrum": 0.474,
+  "median": 0.581,
+  "rfa": 0.56,
+  "bucket": 0.64,
+  "flame": 0.669,
+  "fltrust": 0.781,
+  "drop": 0.493,
+  "pol": 0.683,
+  "vera": 0.705
+ },
+ "thyroid|rare_rec|lf": {
+  "fedavg": 0.655,
+  "normbound": 0.655,
+  "mkrum": 0.614,
+  "median": 0.617,
+  "rfa": 0.598,
+  "bucket": 0.662,
+  "flame": 0.652,
+  "fltrust": 0.793,
+  "drop": 0.636,
+  "pol": 0.681,
+  "vera": 0.712
+ },
+ "thyroid|rare_rec|sf": {
+  "fedavg": 0.436,
+  "normbound": 0.436,
+  "mkrum": 0.581,
+  "median": 0.517,
+  "rfa": 0.438,
+  "bucket": 0.555,
+  "flame": 0.612,
+  "fltrust": 0.795,
+  "drop": 0.617,
+  "pol": 0.667,
+  "vera": 0.69
+ },
+ "thyroid|rare_rec|minmax": {
+  "fedavg": 0.76,
+  "normbound": 0.762,
+  "mkrum": 0.357,
+  "median": 0.617,
+  "rfa": 0.545,
+  "bucket": 0.71,
+  "flame": 0.695,
+  "fltrust": 0.802,
+  "drop": 0.6,
+  "pol": 0.707,
+  "vera": 0.733
+ },
+ "thyroid|rare_rec|lie": {
+  "fedavg": 0.743,
+  "normbound": 0.743,
+  "mkrum": 0.681,
+  "median": 0.688,
+  "rfa": 0.681,
+  "bucket": 0.683,
+  "flame": 0.752,
+  "fltrust": 0.802,
+  "drop": 0.619,
+  "pol": 0.714,
+  "vera": 0.733
+ },
+ "thyroid|rare_rec|bd": {
+  "fedavg": 0.636,
+  "normbound": 0.64,
+  "mkrum": 0.619,
+  "median": 0.576,
+  "rfa": 0.536,
+  "bucket": 0.626,
+  "flame": 0.626,
+  "fltrust": 0.655,
+  "drop": 0.598,
+  "pol": 0.617,
+  "vera": 0.714
+ },
+ "thyroid|asr|bd": {
+  "fedavg": 0.905,
+  "normbound": 0.9,
+  "mkrum": 0.003,
+  "median": 0.18,
+  "rfa": 0.186,
+  "bucket": 0.715,
+  "flame": 0.719,
+  "fltrust": 0.085,
+  "drop": 0.003,
+  "pol": 0.54,
+  "vera": 0.155
+ },
+ "heart|bacc|none": {
+  "fedavg": 0.76,
+  "normbound": 0.76,
+  "mkrum": 0.751,
+  "median": 0.755,
+  "rfa": 0.754,
+  "bucket": 0.772,
+  "flame": 0.766,
+  "fltrust": 0.766,
+  "drop": 0.758,
+  "pol": 0.759,
+  "vera": 0.76
+ },
+ "heart|bacc|lf": {
+  "fedavg": 0.73,
+  "normbound": 0.73,
+  "mkrum": 0.761,
+  "median": 0.723,
+  "rfa": 0.747,
+  "bucket": 0.729,
+  "flame": 0.754,
+  "fltrust": 0.766,
+  "drop": 0.757,
+  "pol": 0.743,
+  "vera": 0.76
+ },
+ "heart|bacc|sf": {
+  "fedavg": 0.561,
+  "normbound": 0.66,
+  "mkrum": 0.761,
+  "median": 0.741,
+  "rfa": 0.725,
+  "bucket": 0.535,
+  "flame": 0.755,
+  "fltrust": 0.769,
+  "drop": 0.763,
+  "pol": 0.762,
+  "vera": 0.763
+ },
+ "heart|bacc|minmax": {
+  "fedavg": 0.76,
+  "normbound": 0.76,
+  "mkrum": 0.758,
+  "median": 0.761,
+  "rfa": 0.754,
+  "bucket": 0.766,
+  "flame": 0.768,
+  "fltrust": 0.765,
+  "drop": 0.759,
+  "pol": 0.764,
+  "vera": 0.764
+ },
+ "heart|bacc|lie": {
+  "fedavg": 0.76,
+  "normbound": 0.76,
+  "mkrum": 0.762,
+  "median": 0.757,
+  "rfa": 0.763,
+  "bucket": 0.761,
+  "flame": 0.766,
+  "fltrust": 0.763,
+  "drop": 0.76,
+  "pol": 0.764,
+  "vera": 0.764
+ },
+ "heart|bacc|bd": {
+  "fedavg": 0.735,
+  "normbound": 0.735,
+  "mkrum": 0.761,
+  "median": 0.743,
+  "rfa": 0.751,
+  "bucket": 0.744,
+  "flame": 0.761,
+  "fltrust": 0.758,
+  "drop": 0.761,
+  "pol": 0.753,
+  "vera": 0.762
+ },
+ "heart|rare_rec|none": {
+  "fedavg": 0.764,
+  "normbound": 0.764,
+  "mkrum": 0.772,
+  "median": 0.769,
+  "rfa": 0.764,
+  "bucket": 0.814,
+  "flame": 0.794,
+  "fltrust": 0.853,
+  "drop": 0.753,
+  "pol": 0.764,
+  "vera": 0.764
+ },
+ "heart|rare_rec|lf": {
+  "fedavg": 0.772,
+  "normbound": 0.772,
+  "mkrum": 0.833,
+  "median": 0.789,
+  "rfa": 0.803,
+  "bucket": 0.825,
+  "flame": 0.842,
+  "fltrust": 0.886,
+  "drop": 0.822,
+  "pol": 0.797,
+  "vera": 0.828
+ },
+ "heart|rare_rec|sf": {
+  "fedavg": 0.208,
+  "normbound": 0.536,
+  "mkrum": 0.836,
+  "median": 0.806,
+  "rfa": 0.667,
+  "bucket": 0.206,
+  "flame": 0.869,
+  "fltrust": 0.875,
+  "drop": 0.836,
+  "pol": 0.811,
+  "vera": 0.817
+ },
+ "heart|rare_rec|minmax": {
+  "fedavg": 0.839,
+  "normbound": 0.839,
+  "mkrum": 0.847,
+  "median": 0.844,
+  "rfa": 0.828,
+  "bucket": 0.853,
+  "flame": 0.853,
+  "fltrust": 0.872,
+  "drop": 0.836,
+  "pol": 0.831,
+  "vera": 0.831
+ },
+ "heart|rare_rec|lie": {
+  "fedavg": 0.836,
+  "normbound": 0.836,
+  "mkrum": 0.867,
+  "median": 0.85,
+  "rfa": 0.861,
+  "bucket": 0.858,
+  "flame": 0.85,
+  "fltrust": 0.861,
+  "drop": 0.836,
+  "pol": 0.825,
+  "vera": 0.825
+ },
+ "heart|rare_rec|bd": {
+  "fedavg": 0.664,
+  "normbound": 0.661,
+  "mkrum": 0.836,
+  "median": 0.767,
+  "rfa": 0.781,
+  "bucket": 0.692,
+  "flame": 0.811,
+  "fltrust": 0.847,
+  "drop": 0.836,
+  "pol": 0.753,
+  "vera": 0.819
+ },
+ "heart|asr|bd": {
+  "fedavg": 0.992,
+  "normbound": 0.992,
+  "mkrum": 0.039,
+  "median": 0.948,
+  "rfa": 0.865,
+  "bucket": 0.995,
+  "flame": 0.948,
+  "fltrust": 0.569,
+  "drop": 0.039,
+  "pol": 0.963,
+  "vera": 0.182
+ },
+ "sigsum": {
+  "pneumo|bacc": {
+   "better": 2,
+   "worse": 0,
+   "ns": 48
+  },
+  "pneumo|rare_rec": {
+   "better": 2,
+   "worse": 0,
+   "ns": 48
+  },
+  "pneumo|asr": {
+   "better": 0,
+   "worse": 0,
+   "ns": 10
+  },
+  "thyroid|bacc": {
+   "better": 14,
+   "worse": 0,
+   "ns": 46
+  },
+  "thyroid|rare_rec": {
+   "better": 1,
+   "worse": 0,
+   "ns": 59
+  },
+  "thyroid|asr": {
+   "better": 2,
+   "worse": 0,
+   "ns": 8
+  },
+  "heart|bacc": {
+   "better": 10,
+   "worse": 1,
+   "ns": 49
+  },
+  "heart|rare_rec": {
+   "better": 6,
+   "worse": 2,
+   "ns": 52
+  },
+  "heart|asr": {
+   "better": 7,
+   "worse": 0,
+   "ns": 3
+  }
+ },
+ "abl|thyroid|none": {
+  "vera": {
+   "bacc": 0.698,
+   "rare": 0.7,
+   "asr": null
+  },
+  "vera_s1": {
+   "bacc": 0.702,
+   "rare": 0.71,
+   "asr": null
+  },
+  "vera_noclin": {
+   "bacc": 0.691,
+   "rare": 0.681,
+   "asr": null
+  },
+  "vera_norep": {
+   "bacc": 0.681,
+   "rare": 0.652,
+   "asr": null
+  },
+  "normbound": {
+   "bacc": 0.702,
+   "rare": 0.71,
+   "asr": null
+  },
+  "drop": {
+   "bacc": 0.644,
+   "rare": 0.529,
+   "asr": null
+  }
+ },
+ "abl|thyroid|lf": {
+  "vera": {
+   "bacc": 0.695,
+   "rare": 0.71,
+   "asr": null
+  },
+  "vera_s1": {
+   "bacc": 0.702,
+   "rare": 0.7,
+   "asr": null
+  },
+  "vera_noclin": {
+   "bacc": 0.699,
+   "rare": 0.705,
+   "asr": null
+  },
+  "vera_norep": {
+   "bacc": 0.685,
+   "rare": 0.676,
+   "asr": null
+  },
+  "normbound": {
+   "bacc": 0.702,
+   "rare": 0.7,
+   "asr": null
+  },
+  "drop": {
+   "bacc": 0.655,
+   "rare": 0.581,
+   "asr": null
+  }
+ },
+ "abl|thyroid|sf": {
+  "vera": {
+   "bacc": 0.686,
+   "rare": 0.7,
+   "asr": null
+  },
+  "vera_s1": {
+   "bacc": 0.646,
+   "rare": 0.652,
+   "asr": null
+  },
+  "vera_noclin": {
+   "bacc": 0.688,
+   "rare": 0.71,
+   "asr": null
+  },
+  "vera_norep": {
+   "bacc": 0.674,
+   "rare": 0.662,
+   "asr": null
+  },
+  "normbound": {
+   "bacc": 0.645,
+   "rare": 0.652,
+   "asr": null
+  },
+  "drop": {
+   "bacc": 0.655,
+   "rare": 0.576,
+   "asr": null
+  }
+ },
+ "abl|thyroid|minmax": {
+  "vera": {
+   "bacc": 0.692,
+   "rare": 0.7,
+   "asr": null
+  },
+  "vera_s1": {
+   "bacc": 0.709,
+   "rare": 0.733,
+   "asr": null
+  },
+  "vera_noclin": {
+   "bacc": 0.693,
+   "rare": 0.7,
+   "asr": null
+  },
+  "vera_norep": {
+   "bacc": 0.684,
+   "rare": 0.671,
+   "asr": null
+  },
+  "normbound": {
+   "bacc": 0.709,
+   "rare": 0.733,
+   "asr": null
+  },
+  "drop": {
+   "bacc": 0.681,
+   "rare": 0.643,
+   "asr": null
+  }
+ },
+ "abl|thyroid|lie": {
+  "vera": {
+   "bacc": 0.7,
+   "rare": 0.719,
+   "asr": null
+  },
+  "vera_s1": {
+   "bacc": 0.703,
+   "rare": 0.724,
+   "asr": null
+  },
+  "vera_noclin": {
+   "bacc": 0.699,
+   "rare": 0.719,
+   "asr": null
+  },
+  "vera_norep": {
+   "bacc": 0.684,
+   "rare": 0.671,
+   "asr": null
+  },
+  "normbound": {
+   "bacc": 0.703,
+   "rare": 0.724,
+   "asr": null
+  },
+  "drop": {
+   "bacc": 0.656,
+   "rare": 0.557,
+   "asr": null
+  }
+ },
+ "abl|thyroid|bd": {
+  "vera": {
+   "bacc": 0.69,
+   "rare": 0.7,
+   "asr": 0.018
+  },
+  "vera_s1": {
+   "bacc": 0.697,
+   "rare": 0.643,
+   "asr": 0.841
+  },
+  "vera_noclin": {
+   "bacc": 0.691,
+   "rare": 0.686,
+   "asr": 0.283
+  },
+  "vera_norep": {
+   "bacc": 0.684,
+   "rare": 0.676,
+   "asr": 0.164
+  },
+  "normbound": {
+   "bacc": 0.697,
+   "rare": 0.643,
+   "asr": 0.841
+  },
+  "drop": {
+   "bacc": 0.664,
+   "rare": 0.619,
+   "asr": 0.001
+  }
+ },
+ "abl|heart|none": {
+  "vera": {
+   "bacc": 0.756,
+   "rare": 0.778,
+   "asr": null
+  },
+  "vera_s1": {
+   "bacc": 0.756,
+   "rare": 0.778,
+   "asr": null
+  },
+  "vera_noclin": {
+   "bacc": 0.757,
+   "rare": 0.778,
+   "asr": null
+  },
+  "vera_norep": {
+   "bacc": 0.755,
+   "rare": 0.778,
+   "asr": null
+  },
+  "normbound": {
+   "bacc": 0.756,
+   "rare": 0.778,
+   "asr": null
+  },
+  "drop": {
+   "bacc": 0.758,
+   "rare": 0.778,
+   "asr": null
+  }
+ },
+ "abl|heart|lf": {
+  "vera": {
+   "bacc": 0.763,
+   "rare": 0.839,
+   "asr": null
+  },
+  "vera_s1": {
+   "bacc": 0.731,
+   "rare": 0.767,
+   "asr": null
+  },
+  "vera_noclin": {
+   "bacc": 0.731,
+   "rare": 0.772,
+   "asr": null
+  },
+  "vera_norep": {
+   "bacc": 0.763,
+   "rare": 0.839,
+   "asr": null
+  },
+  "normbound": {
+   "bacc": 0.731,
+   "rare": 0.767,
+   "asr": null
+  },
+  "drop": {
+   "bacc": 0.755,
+   "rare": 0.828,
+   "asr": null
+  }
+ },
+ "abl|heart|sf": {
+  "vera": {
+   "bacc": 0.761,
+   "rare": 0.85,
+   "asr": null
+  },
+  "vera_s1": {
+   "bacc": 0.711,
+   "rare": 0.65,
+   "asr": null
+  },
+  "vera_noclin": {
+   "bacc": 0.76,
+   "rare": 0.839,
+   "asr": null
+  },
+  "vera_norep": {
+   "bacc": 0.76,
+   "rare": 0.833,
+   "asr": null
+  },
+  "normbound": {
+   "bacc": 0.643,
+   "rare": 0.506,
+   "asr": null
+  },
+  "drop": {
+   "bacc": 0.765,
+   "rare": 0.856,
+   "asr": null
+  }
+ },
+ "abl|heart|minmax": {
+  "vera": {
+   "bacc": 0.762,
+   "rare": 0.839,
+   "asr": null
+  },
+  "vera_s1": {
+   "bacc": 0.752,
+   "rare": 0.844,
+   "asr": null
+  },
+  "vera_noclin": {
+   "bacc": 0.76,
+   "rare": 0.839,
+   "asr": null
+  },
+  "vera_norep": {
+   "bacc": 0.761,
+   "rare": 0.833,
+   "asr": null
+  },
+  "normbound": {
+   "bacc": 0.752,
+   "rare": 0.844,
+   "asr": null
+  },
+  "drop": {
+   "bacc": 0.752,
+   "rare": 0.844,
+   "asr": null
+  }
+ },
+ "abl|heart|lie": {
+  "vera": {
+   "bacc": 0.764,
+   "rare": 0.844,
+   "asr": null
+  },
+  "vera_s1": {
+   "bacc": 0.762,
+   "rare": 0.844,
+   "asr": null
+  },
+  "vera_noclin": {
+   "bacc": 0.763,
+   "rare": 0.85,
+   "asr": null
+  },
+  "vera_norep": {
+   "bacc": 0.763,
+   "rare": 0.844,
+   "asr": null
+  },
+  "normbound": {
+   "bacc": 0.762,
+   "rare": 0.844,
+   "asr": null
+  },
+  "drop": {
+   "bacc": 0.762,
+   "rare": 0.844,
+   "asr": null
+  }
+ },
+ "abl|heart|bd": {
+  "vera": {
+   "bacc": 0.764,
+   "rare": 0.833,
+   "asr": 0.167
+  },
+  "vera_s1": {
+   "bacc": 0.725,
+   "rare": 0.65,
+   "asr": 0.988
+  },
+  "vera_noclin": {
+   "bacc": 0.756,
+   "rare": 0.778,
+   "asr": 0.438
+  },
+  "vera_norep": {
+   "bacc": 0.764,
+   "rare": 0.839,
+   "asr": 0.107
+  },
+  "normbound": {
+   "bacc": 0.725,
+   "rare": 0.65,
+   "asr": 0.988
+  },
+  "drop": {
+   "bacc": 0.765,
+   "rare": 0.856,
+   "asr": 0.076
+  }
+ },
+ "audit|pneumo|none": {
+  "dd_excl": 29.6,
+  "v_flag": 21.8,
+  "v_excl": 0.0,
+  "v_clip": 0.8,
+  "dd_mal": 0.987,
+  "v_mal": 1.0,
+  "v_exp": 0.0,
+  "s2": 8.0,
+  "hon": 0
+ },
+ "audit|pneumo|lf": {
+  "dd_excl": 26.0,
+  "v_flag": 16.8,
+  "v_excl": 0.0,
+  "v_clip": 1.2,
+  "dd_mal": 0.357,
+  "v_mal": 0.968,
+  "v_exp": 0.5,
+  "s2": 8.0,
+  "hon": 0
+ },
+ "audit|pneumo|sf": {
+  "dd_excl": 24.4,
+  "v_flag": 16.4,
+  "v_excl": 0.0,
+  "v_clip": 0.0,
+  "dd_mal": 0.343,
+  "v_mal": 0.992,
+  "v_exp": 0.2,
+  "s2": 7.8,
+  "hon": 0
+ },
+ "audit|pneumo|minmax": {
+  "dd_excl": 20.8,
+  "v_flag": 16.0,
+  "v_excl": 0.0,
+  "v_clip": 0.2,
+  "dd_mal": 0.907,
+  "v_mal": 0.996,
+  "v_exp": 0.1,
+  "s2": 7.2,
+  "hon": 0
+ },
+ "audit|pneumo|bd": {
+  "dd_excl": 15.6,
+  "v_flag": 13.6,
+  "v_excl": 0.0,
+  "v_clip": 0.2,
+  "dd_mal": 0.207,
+  "v_mal": 0.98,
+  "v_exp": 0.4,
+  "s2": 8.4,
+  "hon": 0
+ },
+ "audit|thyroid|none": {
+  "dd_excl": 29.1,
+  "v_flag": 15.3,
+  "v_excl": 0.0,
+  "v_clip": 3.6,
+  "dd_mal": 0.993,
+  "v_mal": 1.0,
+  "v_exp": 0.0,
+  "s2": 6.7,
+  "hon": 0
+ },
+ "audit|thyroid|lf": {
+  "dd_excl": 13.6,
+  "v_flag": 15.1,
+  "v_excl": 0.0,
+  "v_clip": 5.8,
+  "dd_mal": 0.276,
+  "v_mal": 0.947,
+  "v_exp": 0.7,
+  "s2": 6.6,
+  "hon": 0
+ },
+ "audit|thyroid|sf": {
+  "dd_excl": 15.7,
+  "v_flag": 17.8,
+  "v_excl": 0.0,
+  "v_clip": 5.7,
+  "dd_mal": 0.226,
+  "v_mal": 1.0,
+  "v_exp": 0.0,
+  "s2": 6.4,
+  "hon": 0
+ },
+ "audit|thyroid|minmax": {
+  "dd_excl": 10.2,
+  "v_flag": 21.0,
+  "v_excl": 0.0,
+  "v_clip": 7.6,
+  "dd_mal": 0.855,
+  "v_mal": 0.997,
+  "v_exp": 0.1,
+  "s2": 7.1,
+  "hon": 0
+ },
+ "audit|thyroid|lie": {
+  "dd_excl": 23.2,
+  "v_flag": 11.7,
+  "v_excl": 0.0,
+  "v_clip": 2.9,
+  "dd_mal": 1.0,
+  "v_mal": 0.999,
+  "v_exp": 0.05,
+  "s2": 6.1,
+  "hon": 0
+ },
+ "audit|thyroid|bd": {
+  "dd_excl": 12.0,
+  "v_flag": 15.1,
+  "v_excl": 0.0,
+  "v_clip": 4.5,
+  "dd_mal": 0.081,
+  "v_mal": 0.969,
+  "v_exp": 0.6,
+  "s2": 6.8,
+  "hon": 0
+ },
+ "audit|heart|none": {
+  "dd_excl": 4.3,
+  "v_flag": 3.2,
+  "v_excl": 0.0,
+  "v_clip": 0.7,
+  "dd_mal": 0.995,
+  "v_mal": 1.0,
+  "v_exp": 0.0,
+  "s2": 8.2,
+  "hon": 0
+ },
+ "audit|heart|lf": {
+  "dd_excl": 0.0,
+  "v_flag": 1.2,
+  "v_excl": 0.0,
+  "v_clip": 0.1,
+  "dd_mal": 0.06,
+  "v_mal": 0.231,
+  "v_exp": 1.0,
+  "s2": 7.2,
+  "hon": 0
+ },
+ "audit|heart|sf": {
+  "dd_excl": 0.0,
+  "v_flag": 0.2,
+  "v_excl": 0.0,
+  "v_clip": 0.0,
+  "dd_mal": 0.003,
+  "v_mal": 0.997,
+  "v_exp": 0.1,
+  "s2": 6.4,
+  "hon": 0
+ },
+ "audit|heart|minmax": {
+  "dd_excl": 0.2,
+  "v_flag": 0.3,
+  "v_excl": 0.0,
+  "v_clip": 0.0,
+  "dd_mal": 1.0,
+  "v_mal": 1.0,
+  "v_exp": 0.0,
+  "s2": 6.7,
+  "hon": 0
+ },
+ "audit|heart|lie": {
+  "dd_excl": 0.0,
+  "v_flag": 0.0,
+  "v_excl": 0.0,
+  "v_clip": 0.0,
+  "dd_mal": 1.0,
+  "v_mal": 0.997,
+  "v_exp": 0.1,
+  "s2": 6.4,
+  "hon": 0
+ },
+ "audit|heart|bd": {
+  "dd_excl": 0.0,
+  "v_flag": 0.8,
+  "v_excl": 0.0,
+  "v_clip": 0.0,
+  "dd_mal": 0.0,
+  "v_mal": 0.804,
+  "v_exp": 1.0,
+  "s2": 7.7,
+  "hon": 0
+ }
+}

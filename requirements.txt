@@ -1,0 +1,6 @@
+numpy>=2.0
+scipy>=1.13
+pandas>=2.2
+matplotlib>=3.8
+pyreadr>=0.5      # Fed-Heart-Disease .rda files
+torch>=2.3        # only for experiments/src/torch_exp.py (determinism, gradient inversion, ResNet-18 overhead)
